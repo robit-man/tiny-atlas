@@ -1,0 +1,4 @@
+.venv
+bundle_latents/*
+__*
+*.sqlite

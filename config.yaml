@@ -1,0 +1,56 @@
+seed: 1337
+
+data:
+  patch_size: 128
+  tile_size: 0  # HGT: ignored (tile size inferred from file bytes)
+  elev_scale_m: 2000.0
+
+  zoom: 12
+  max_tiles: 0
+  shuffle_tiles: true
+  cache_tiles: 32
+
+train:
+  epochs: 10
+
+  # ↓ Reduced from 768 to avoid OOM (world_size=3 => 192 / GPU)
+  global_batch_size: 576
+
+  # LR scaled ~linearly vs original (192 → 576 is 3×)
+  lr: 9.0e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  amp: true
+
+  num_workers: 8
+  prefetch_factor: 4
+  persistent_workers: true
+
+  w_recon: 1.0
+  w_grad: 0.2
+
+eval:
+  enabled: true
+  opentopo_url: "http://127.0.0.1:5000/v1/mapzen"
+  timeout_s: 3.0
+
+  every_steps: 200
+  num_points_step: 256
+
+  num_points_epoch: 2048
+
+model:
+  latent_dim: 32
+
+  d_model: 128
+  nhead: 4
+  ff_dim: 256
+  num_decoder_layers: 3
+  num_latent_tokens: 4
+  num_encoder_layers: 2
+
+run:
+  out_dir: runs
+  ckpt_dir: checkpoints
+  best_name: best.pt
+
