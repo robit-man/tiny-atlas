@@ -8,6 +8,7 @@ import subprocess
 import sys
 import venv
 from datetime import datetime
+import time
 from typing import Any, Dict, List, Tuple
 
 
@@ -149,6 +150,8 @@ def _env_with_state(state: Dict[str, Any]) -> Dict[str, str]:
     ort = state.get("ort_log_severity")
     if ort:
         env["ORT_LOG_SEVERITY_LEVEL"] = str(ort)
+    env.setdefault("PYTHONUNBUFFERED", "1")
+    env.setdefault("CUDA_DEVICE_ORDER", "PCI_BUS_ID")
     return env
 
 
@@ -186,6 +189,16 @@ def run_command_bg(stdscr, cmd: List[str], env: Dict[str, str], label: str, stat
         {"pid": p.pid, "cmd": cmd, "log": log_path, "label": label, "ts": datetime.now().isoformat()}
     )
     save_state(state)
+    time.sleep(1.0)
+    if p.poll() is not None:
+        lines = tail_lines(log_path, max_lines=400)
+        show_text(stdscr, f"{label} exited early (code {p.returncode})", lines)
+        return
+    # Try to display initial log output so the user can see it's alive.
+    lines = tail_lines(log_path, max_lines=200)
+    if lines:
+        show_text(stdscr, f"{label} started (pid {p.pid})", lines)
+        return
     prompt(stdscr, f"Started {label} (pid {p.pid}). Log: {log_path}. Press Enter.", "")
 
 

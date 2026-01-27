@@ -122,6 +122,22 @@ def main():
         except Exception:
             pass
 
+    try:
+        dev_name = torch.cuda.get_device_name(device) if device.type == "cuda" else "cpu"
+    except Exception:
+        dev_name = "unknown"
+    print(json.dumps({
+        "type": "init",
+        "rank": rank,
+        "world": world,
+        "local_rank": local_rank,
+        "pid": os.getpid(),
+        "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES", ""),
+        "device": str(device),
+        "device_name": dev_name,
+        "tile_root": os.path.abspath(tiles_root),
+    }), flush=True)
+
     dataset = LatLonElevationDataset(
         tiles_root=tiles_root,
         samples_per_tile=int(data_cfg.get("samples_per_tile", 1024)),

@@ -132,6 +132,22 @@ def main():
         except Exception:
             pass
 
+    try:
+        dev_name = torch.cuda.get_device_name(device) if device.type == "cuda" else "cpu"
+    except Exception:
+        dev_name = "unknown"
+    print(json.dumps({
+        "type": "init",
+        "rank": rank,
+        "world": world,
+        "local_rank": local_rank,
+        "pid": os.getpid(),
+        "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES", ""),
+        "device": str(device),
+        "device_name": dev_name,
+        "tile_root": os.path.abspath(tiles_root),
+    }), flush=True)
+
     geojson_root = data_cfg.get("geojson_root", "elevation_model/geojson")
     regions_index_path = data_cfg.get("regions_index", "elevation_model/regions_index.json")
     region_index = ensure_region_index(geojson_root, regions_index_path)
