@@ -1,0 +1,492 @@
+{
+  "generated_from": "https://www.geoboundaries.org/api/current/gbOpen/ALL/ADM3/",
+  "adm_level": "ADM3",
+  "countries": [
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "boundary_id": "AGO-ADM3-77060369",
+      "file": "ADM3/AGO.geojson"
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "boundary_id": "ALB-ADM3-75397710",
+      "file": "ADM3/ALB.geojson"
+    },
+    {
+      "iso3": "ASM",
+      "name": "American Samoa",
+      "boundary_id": "ASM-ADM3-99443796",
+      "file": "ADM3/ASM.geojson"
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "boundary_id": "AUT-ADM3-71698017",
+      "file": "ADM3/AUT.geojson"
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "boundary_id": "BDI-ADM3-37066493",
+      "file": "ADM3/BDI.geojson"
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "boundary_id": "BEL-ADM3-23234654",
+      "file": "ADM3/BEL.geojson"
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "boundary_id": "BEN-ADM3-84187393",
+      "file": "ADM3/BEN.geojson"
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "boundary_id": "BFA-ADM3-42667915",
+      "file": "ADM3/BFA.geojson"
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "boundary_id": "BGD-ADM3-5055444",
+      "file": "ADM3/BGD.geojson"
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "boundary_id": "BIH-ADM3-43093233",
+      "file": "ADM3/BIH.geojson"
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia (Plurinational State of)",
+      "boundary_id": "BOL-ADM3-33444609",
+      "file": "ADM3/BOL.geojson"
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "boundary_id": "CAF-ADM3-52401652",
+      "file": "ADM3/CAF.geojson"
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "boundary_id": "CAN-ADM3-43193130",
+      "file": "ADM3/CAN.geojson"
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "boundary_id": "CHE-ADM3-14041887",
+      "file": "ADM3/CHE.geojson"
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "boundary_id": "CHL-ADM3-31580391",
+      "file": "ADM3/CHL.geojson"
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "boundary_id": "CHN-ADM3-62558664",
+      "file": "ADM3/CHN.geojson"
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "boundary_id": "CIV-ADM3-97208781",
+      "file": "ADM3/CIV.geojson"
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "boundary_id": "CMR-ADM3-9386221",
+      "file": "ADM3/CMR.geojson"
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "boundary_id": "COM-ADM3-83877399",
+      "file": "ADM3/COM.geojson"
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "boundary_id": "CRI-ADM3-57209832",
+      "file": "ADM3/CRI.geojson"
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "boundary_id": "CZE-ADM3-79998276",
+      "file": "ADM3/CZE.geojson"
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "boundary_id": "DEU-ADM3-24449704",
+      "file": "ADM3/DEU.geojson"
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "boundary_id": "DZA-ADM3-69997007",
+      "file": "ADM3/DZA.geojson"
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "boundary_id": "ESP-ADM3-28895703",
+      "file": "ADM3/ESP.geojson"
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "boundary_id": "EST-ADM3-93132946",
+      "file": "ADM3/EST.geojson"
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "boundary_id": "ETH-ADM3-50319843",
+      "file": "ADM3/ETH.geojson"
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "boundary_id": "FIN-ADM3-76405175",
+      "file": "ADM3/FIN.geojson"
+    },
+    {
+      "iso3": "FJI",
+      "name": "Fiji",
+      "boundary_id": "FJI-ADM3-44548153",
+      "file": "ADM3/FJI.geojson"
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "boundary_id": "FRA-ADM3-44848369",
+      "file": "ADM3/FRA.geojson"
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "boundary_id": "GBR-ADM3-12218062",
+      "file": "ADM3/GBR.geojson"
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "boundary_id": "GIN-ADM3-73739313",
+      "file": "ADM3/GIN.geojson"
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "boundary_id": "GMB-ADM3-80922684",
+      "file": "ADM3/GMB.geojson"
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "boundary_id": "GRC-ADM3-53547021",
+      "file": "ADM3/GRC.geojson"
+    },
+    {
+      "iso3": "GUF",
+      "name": "French Guiana",
+      "boundary_id": "GUF-ADM3-71601473",
+      "file": "ADM3/GUF.geojson"
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "boundary_id": "HTI-ADM3-83149761",
+      "file": "ADM3/HTI.geojson"
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "boundary_id": "HUN-ADM3-24034025",
+      "file": "ADM3/HUN.geojson"
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "boundary_id": "IND-ADM3-7132399",
+      "file": "ADM3/IND.geojson"
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran (Islamic Republic of)",
+      "boundary_id": "IRN-ADM3-9664099",
+      "file": "ADM3/IRN.geojson"
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "boundary_id": "ITA-ADM3-16045082",
+      "file": "ADM3/ITA.geojson"
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "boundary_id": "JAM-ADM3-20457510",
+      "file": "ADM3/JAM.geojson"
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "boundary_id": "KEN-ADM3-90231094",
+      "file": "ADM3/KEN.geojson"
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "boundary_id": "KHM-ADM3-89927896",
+      "file": "ADM3/KHM.geojson"
+    },
+    {
+      "iso3": "KOR",
+      "name": "Republic of Korea",
+      "boundary_id": "KOR-ADM3-71637012",
+      "file": "ADM3/KOR.geojson"
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "boundary_id": "LKA-ADM3-8540358",
+      "file": "ADM3/LKA.geojson"
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "boundary_id": "LTU-ADM3-97415170",
+      "file": "ADM3/LTU.geojson"
+    },
+    {
+      "iso3": "LUX",
+      "name": "Luxembourg",
+      "boundary_id": "LUX-ADM3-74442317",
+      "file": "ADM3/LUX.geojson"
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "boundary_id": "MDG-ADM3-12599549",
+      "file": "ADM3/MDG.geojson"
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "boundary_id": "MLI-ADM3-61693064",
+      "file": "ADM3/MLI.geojson"
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "boundary_id": "MMR-ADM3-66882298",
+      "file": "ADM3/MMR.geojson"
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "boundary_id": "MOZ-ADM3-64754581",
+      "file": "ADM3/MOZ.geojson"
+    },
+    {
+      "iso3": "MTQ",
+      "name": "Martinique",
+      "boundary_id": "MTQ-ADM3-50071667",
+      "file": "ADM3/MTQ.geojson"
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "boundary_id": "MWI-ADM3-60268647",
+      "file": "ADM3/MWI.geojson"
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "boundary_id": "MYS-ADM3-33779110",
+      "file": "ADM3/MYS.geojson"
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "boundary_id": "NER-ADM3-39565319",
+      "file": "ADM3/NER.geojson"
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "boundary_id": "NPL-ADM3-92635248",
+      "file": "ADM3/NPL.geojson"
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "boundary_id": "NZL-ADM3-7338077",
+      "file": "ADM3/NZL.geojson"
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "boundary_id": "PAK-ADM3-9618217",
+      "file": "ADM3/PAK.geojson"
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "boundary_id": "PAN-ADM3-15828444",
+      "file": "ADM3/PAN.geojson"
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "boundary_id": "PHL-ADM3-30758251",
+      "file": "ADM3/PHL.geojson"
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "boundary_id": "PNG-ADM3-22992897",
+      "file": "ADM3/PNG.geojson"
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "boundary_id": "POL-ADM3-59564084",
+      "file": "ADM3/POL.geojson"
+    },
+    {
+      "iso3": "PRI",
+      "name": "Puerto Rico",
+      "boundary_id": "PRI-ADM3-40160450",
+      "file": "ADM3/PRI.geojson"
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "boundary_id": "PRT-ADM3-12082587",
+      "file": "ADM3/PRT.geojson"
+    },
+    {
+      "iso3": "REU",
+      "name": "Réunion",
+      "boundary_id": "REU-ADM3-85984447",
+      "file": "ADM3/REU.geojson"
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "boundary_id": "RWA-ADM3-72400831",
+      "file": "ADM3/RWA.geojson"
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "boundary_id": "SEN-ADM3-17353745",
+      "file": "ADM3/SEN.geojson"
+    },
+    {
+      "iso3": "SLB",
+      "name": "Solomon Islands",
+      "boundary_id": "SLB-ADM3-93323949",
+      "file": "ADM3/SLB.geojson"
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "boundary_id": "SLE-ADM3-37073778",
+      "file": "ADM3/SLE.geojson"
+    },
+    {
+      "iso3": "SVK",
+      "name": "Slovakia",
+      "boundary_id": "SVK-ADM3-97400419",
+      "file": "ADM3/SVK.geojson"
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "boundary_id": "SWE-ADM3-48621223",
+      "file": "ADM3/SWE.geojson"
+    },
+    {
+      "iso3": "SYC",
+      "name": "Seychelles",
+      "boundary_id": "SYC-ADM3-93983054",
+      "file": "ADM3/SYC.geojson"
+    },
+    {
+      "iso3": "SYR",
+      "name": "Syrian Arab Republic",
+      "boundary_id": "SYR-ADM3-7960031",
+      "file": "ADM3/SYR.geojson"
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "boundary_id": "TUN-ADM3-52573787",
+      "file": "ADM3/TUN.geojson"
+    },
+    {
+      "iso3": "TUV",
+      "name": "Tuvalu",
+      "boundary_id": "TUV-ADM3-10671868",
+      "file": "ADM3/TUV.geojson"
+    },
+    {
+      "iso3": "TZA",
+      "name": "United Republic of Tanzania",
+      "boundary_id": "TZA-ADM3-66589294",
+      "file": "ADM3/TZA.geojson"
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "boundary_id": "UGA-ADM3-73843447",
+      "file": "ADM3/UGA.geojson"
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "boundary_id": "UKR-ADM3-10664576",
+      "file": "ADM3/UKR.geojson"
+    },
+    {
+      "iso3": "VIR",
+      "name": "United States Virgin Islands",
+      "boundary_id": "VIR-ADM3-14107722",
+      "file": "ADM3/VIR.geojson"
+    },
+    {
+      "iso3": "VUT",
+      "name": "Vanuatu",
+      "boundary_id": "VUT-ADM3-87457531",
+      "file": "ADM3/VUT.geojson"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "boundary_id": "ZAF-ADM3-15628383",
+      "file": "ADM3/ZAF.geojson"
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "boundary_id": "ZWE-ADM3-86381464",
+      "file": "ADM3/ZWE.geojson"
+    }
+  ]
+}

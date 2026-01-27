@@ -1,0 +1,498 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Fontvieille",
+        "shapeISO": "",
+        "shapeID": "19026983B99457100396608",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4120416,
+              43.7280955
+            ],
+            [
+              7.4185234,
+              43.7247599
+            ],
+            [
+              7.42398,
+              43.7279639
+            ],
+            [
+              7.4228046,
+              43.7294114
+            ],
+            [
+              7.4175186,
+              43.7315738
+            ],
+            [
+              7.4158604,
+              43.7313885
+            ],
+            [
+              7.4120416,
+              43.7280955
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Monaco-Ville",
+        "shapeISO": "",
+        "shapeID": "19026983B74869350206013",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4228046,
+              43.7294114
+            ],
+            [
+              7.4268442,
+              43.7305617
+            ],
+            [
+              7.4282603,
+              43.7328137
+            ],
+            [
+              7.4175186,
+              43.7315738
+            ],
+            [
+              7.4228046,
+              43.7294114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "La Condamine",
+        "shapeISO": "",
+        "shapeID": "19026983B96648976473188",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4175186,
+              43.7315738
+            ],
+            [
+              7.4282603,
+              43.7328137
+            ],
+            [
+              7.4320852,
+              43.7364127
+            ],
+            [
+              7.4295135,
+              43.7377459
+            ],
+            [
+              7.4222651,
+              43.7370711
+            ],
+            [
+              7.420872,
+              43.7370979
+            ],
+            [
+              7.4172152,
+              43.7342958
+            ],
+            [
+              7.4158604,
+              43.7313885
+            ],
+            [
+              7.4175186,
+              43.7315738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "La Rousse",
+        "shapeISO": "",
+        "shapeID": "19026983B26120633437362",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4286031,
+              43.7460312
+            ],
+            [
+              7.4307593,
+              43.745595
+            ],
+            [
+              7.4383805,
+              43.7494132
+            ],
+            [
+              7.4386621,
+              43.7512496
+            ],
+            [
+              7.4369097,
+              43.7519311
+            ],
+            [
+              7.4359783,
+              43.7499924
+            ],
+            [
+              7.4306408,
+              43.7490241
+            ],
+            [
+              7.4286031,
+              43.7460312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Larvotto",
+        "shapeISO": "",
+        "shapeID": "19026983B17154892482417",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4307593,
+              43.745595
+            ],
+            [
+              7.4305082,
+              43.7409359
+            ],
+            [
+              7.4344424,
+              43.7466709
+            ],
+            [
+              7.436619,
+              43.7476607
+            ],
+            [
+              7.4398163,
+              43.7465797
+            ],
+            [
+              7.4383805,
+              43.7494132
+            ],
+            [
+              7.4307593,
+              43.745595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Monte-Carlo",
+        "shapeISO": "",
+        "shapeID": "19026983B65741742743586",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4295135,
+              43.7377459
+            ],
+            [
+              7.4305082,
+              43.7409359
+            ],
+            [
+              7.4307593,
+              43.745595
+            ],
+            [
+              7.4286031,
+              43.7460312
+            ],
+            [
+              7.4257418,
+              43.7417566
+            ],
+            [
+              7.4222221,
+              43.7414143
+            ],
+            [
+              7.4191482,
+              43.7388875
+            ],
+            [
+              7.4222651,
+              43.7370711
+            ],
+            [
+              7.4295135,
+              43.7377459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Jardin Exotique",
+        "shapeISO": "",
+        "shapeID": "19026983B36240121695843",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4158604,
+              43.7313885
+            ],
+            [
+              7.4172152,
+              43.7342958
+            ],
+            [
+              7.4144819,
+              43.7359169
+            ],
+            [
+              7.4122892,
+              43.734343
+            ],
+            [
+              7.4129057,
+              43.7316907
+            ],
+            [
+              7.4090279,
+              43.7295783
+            ],
+            [
+              7.4120416,
+              43.7280955
+            ],
+            [
+              7.4158604,
+              43.7313885
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Les Monegetti",
+        "shapeISO": "",
+        "shapeID": "19026983B74744845285354",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.420872,
+              43.7370979
+            ],
+            [
+              7.4188535,
+              43.7386945
+            ],
+            [
+              7.4144819,
+              43.7359169
+            ],
+            [
+              7.4172152,
+              43.7342958
+            ],
+            [
+              7.420872,
+              43.7370979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Sainte-Dévote",
+        "shapeISO": "",
+        "shapeID": "19026983B23086528752726",
+        "shapeGroup": "MCO",
+        "shapeType": "ADM2",
+        "country_iso3": "MCO",
+        "country_name": "Monaco",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "MCO-ADM2-19026983",
+        "boundary_year": "2017",
+        "boundary_license": "Open Data Commons Open Database License 1.0",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.4222651,
+              43.7370711
+            ],
+            [
+              7.4191482,
+              43.7388875
+            ],
+            [
+              7.4188535,
+              43.7386945
+            ],
+            [
+              7.420872,
+              43.7370979
+            ],
+            [
+              7.4222651,
+              43.7370711
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "geoboundaries": {
+    "country_iso3": "MCO",
+    "country_name": "Monaco",
+    "adm_level": "ADM2",
+    "geoboundaries_release": "gbOpen",
+    "boundary_id": "MCO-ADM2-19026983",
+    "boundary_year": "2017",
+    "boundary_license": "Open Data Commons Open Database License 1.0",
+    "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson"
+  }
+}

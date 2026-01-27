@@ -1,0 +1,2051 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Hauma",
+        "shapeISO": "",
+        "shapeID": "33948139B82290381825110",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.112016270131363,
+              -5.670387042335652
+            ],
+            [
+              176.110255469797067,
+              -5.668873266818411
+            ],
+            [
+              176.113339653366523,
+              -5.673502050646961
+            ],
+            [
+              176.114308139824033,
+              -5.67268925788389
+            ],
+            [
+              176.112016270131363,
+              -5.670387042335652
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Lolua",
+        "shapeISO": "",
+        "shapeID": "33948139B18682129171458",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.113339653366523,
+              -5.673502050646961
+            ],
+            [
+              176.114789444442806,
+              -5.675101499159042
+            ],
+            [
+              176.116439912266515,
+              -5.673811243265793
+            ],
+            [
+              176.114308139824033,
+              -5.67268925788389
+            ],
+            [
+              176.113339653366523,
+              -5.673502050646961
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Haumaefa",
+        "shapeISO": "",
+        "shapeID": "33948139B30087839008054",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.114789444442806,
+              -5.675101499159042
+            ],
+            [
+              176.117921738588024,
+              -5.677892014447449
+            ],
+            [
+              176.118994396737747,
+              -5.67706066023201
+            ],
+            [
+              176.116439912266515,
+              -5.673811243265793
+            ],
+            [
+              176.114789444442806,
+              -5.675101499159042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Vao",
+        "shapeISO": "",
+        "shapeID": "33948139B47278370345205",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.117921738588024,
+              -5.677892014447449
+            ],
+            [
+              176.122814195165347,
+              -5.683821315561894
+            ],
+            [
+              176.124292787008613,
+              -5.682186494688612
+            ],
+            [
+              176.118994396737747,
+              -5.67706066023201
+            ],
+            [
+              176.117921738588024,
+              -5.677892014447449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Matagi",
+        "shapeISO": "",
+        "shapeID": "33948139B5264150563840",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                176.125877391094235,
+                -5.680253165569537
+              ],
+              [
+                176.129068917665933,
+                -5.678752254911103
+              ],
+              [
+                176.125352909298755,
+                -5.669668676993918
+              ],
+              [
+                176.119717521323395,
+                -5.662303613856441
+              ],
+              [
+                176.12093387250502,
+                -5.671800081718857
+              ],
+              [
+                176.124515970589016,
+                -5.675404498969328
+              ],
+              [
+                176.125877391094235,
+                -5.680253165569537
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                176.109803344654921,
+                -5.659336187069099
+              ],
+              [
+                176.118849481695094,
+                -5.663275130852448
+              ],
+              [
+                176.115051103680656,
+                -5.659361176326761
+              ],
+              [
+                176.111902448247463,
+                -5.658061730957335
+              ],
+              [
+                176.109803344654921,
+                -5.659336187069099
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Mataluafata",
+        "shapeISO": "",
+        "shapeID": "33948139B35495729479107",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.114308139824033,
+              -5.67268925788389
+            ],
+            [
+              176.114527312330864,
+              -5.670496945071006
+            ],
+            [
+              176.112016270131363,
+              -5.670387042335652
+            ],
+            [
+              176.114308139824033,
+              -5.67268925788389
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Lakena",
+        "shapeISO": "",
+        "shapeID": "33948139B28516646403189",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.059414893365187,
+              -5.64269387840607
+            ],
+            [
+              176.05923517297839,
+              -5.644661219958638
+            ],
+            [
+              176.062410233145016,
+              -5.648029531659554
+            ],
+            [
+              176.078255580580475,
+              -5.652947827726782
+            ],
+            [
+              176.078075860193678,
+              -5.650324741689122
+            ],
+            [
+              176.072324807816329,
+              -5.646032393456142
+            ],
+            [
+              176.066304174858857,
+              -5.643468892541834
+            ],
+            [
+              176.059414893365187,
+              -5.64269387840607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Tonga",
+        "shapeISO": "",
+        "shapeID": "33948139B52868030722723",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.313689519670447,
+              -6.286352582647493
+            ],
+            [
+              176.31371145071239,
+              -6.292162410279178
+            ],
+            [
+              176.32051736871523,
+              -6.301348204465781
+            ],
+            [
+              176.32239607179099,
+              -6.300293289176849
+            ],
+            [
+              176.326092191787581,
+              -6.292712119418915
+            ],
+            [
+              176.322818644068718,
+              -6.286809964544563
+            ],
+            [
+              176.313689519670447,
+              -6.286352582647493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Tokelau",
+        "shapeISO": "",
+        "shapeID": "33948139B19448829688587",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              176.322818644068718,
+              -6.286809964544563
+            ],
+            [
+              176.323246018499731,
+              -6.284811135381827
+            ],
+            [
+              176.325672433699594,
+              -6.283705986398416
+            ],
+            [
+              176.325554551121513,
+              -6.280444569085306
+            ],
+            [
+              176.323825607410157,
+              -6.276259738464986
+            ],
+            [
+              176.320987729458921,
+              -6.274108394716627
+            ],
+            [
+              176.313689519670447,
+              -6.286352582647493
+            ],
+            [
+              176.322818644068718,
+              -6.286809964544563
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Kulia",
+        "shapeISO": "",
+        "shapeID": "33948139B40039870662783",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              177.333581819714425,
+              -6.110110664977921
+            ],
+            [
+              177.336448992811313,
+              -6.107366265705118
+            ],
+            [
+              177.336159141487116,
+              -6.106294022224462
+            ],
+            [
+              177.338727722459112,
+              -6.105399267830048
+            ],
+            [
+              177.338161123640702,
+              -6.103151758319552
+            ],
+            [
+              177.331720784553028,
+              -6.104473822938401
+            ],
+            [
+              177.331173072500292,
+              -6.106872425559503
+            ],
+            [
+              177.333581819714425,
+              -6.110110664977921
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Teava",
+        "shapeISO": "",
+        "shapeID": "33948139B9471758072571",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              177.333581819714425,
+              -6.110110664977921
+            ],
+            [
+              177.338727397096818,
+              -6.114194394271005
+            ],
+            [
+              177.341946036152052,
+              -6.110859524668365
+            ],
+            [
+              177.336448992811313,
+              -6.107366265705118
+            ],
+            [
+              177.333581819714425,
+              -6.110110664977921
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Manutalake",
+        "shapeISO": "",
+        "shapeID": "33948139B42488668501008",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              177.144515432807083,
+              -7.244888653430508
+            ],
+            [
+              177.15026355779284,
+              -7.244713544732711
+            ],
+            [
+              177.150849790351515,
+              -7.24292439243747
+            ],
+            [
+              177.148801782793754,
+              -7.239330861118414
+            ],
+            [
+              177.144515432807083,
+              -7.244888653430508
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Alamoni",
+        "shapeISO": "",
+        "shapeID": "33948139B55306304782384",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              177.144515432807083,
+              -7.244888653430508
+            ],
+            [
+              177.147533646825337,
+              -7.250018213068641
+            ],
+            [
+              177.153394228974861,
+              -7.252213845037057
+            ],
+            [
+              177.16027331677941,
+              -7.252764839964116
+            ],
+            [
+              177.164088538911841,
+              -7.249784457042346
+            ],
+            [
+              177.164814850267277,
+              -7.24672059010432
+            ],
+            [
+              177.162051527376065,
+              -7.246374131124757
+            ],
+            [
+              177.161984740223573,
+              -7.249796979724504
+            ],
+            [
+              177.157960807799981,
+              -7.249546527512853
+            ],
+            [
+              177.152000044772763,
+              -7.247522037977819
+            ],
+            [
+              177.15026355779284,
+              -7.244713544732711
+            ],
+            [
+              177.144515432807083,
+              -7.244888653430508
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Asau",
+        "shapeISO": "",
+        "shapeID": "33948139B37363318127022",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.681072687696059,
+              -7.488568813931922
+            ],
+            [
+              178.678532725774147,
+              -7.489838952753978
+            ],
+            [
+              178.678799524628687,
+              -7.490920206493906
+            ],
+            [
+              178.681610093870006,
+              -7.489973959778684
+            ],
+            [
+              178.681072687696059,
+              -7.488568813931922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Tumaseu",
+        "shapeISO": "",
+        "shapeID": "33948139B75892049878834",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.681072687696059,
+              -7.488568813931922
+            ],
+            [
+              178.680689328896193,
+              -7.487397188602696
+            ],
+            [
+              178.677959078505921,
+              -7.488351472527508
+            ],
+            [
+              178.678532725774147,
+              -7.489838952753978
+            ],
+            [
+              178.681072687696059,
+              -7.488568813931922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Potufale",
+        "shapeISO": "",
+        "shapeID": "33948139B14408350290705",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.680689328896193,
+              -7.487397188602696
+            ],
+            [
+              178.677114188022699,
+              -7.480501983113125
+            ],
+            [
+              178.673554611606335,
+              -7.481189612107019
+            ],
+            [
+              178.677959078505921,
+              -7.488351472527508
+            ],
+            [
+              178.680689328896193,
+              -7.487397188602696
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Temotu",
+        "shapeISO": "",
+        "shapeID": "33948139B29442200117602",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.677114188022699,
+              -7.480501983113125
+            ],
+            [
+              178.679857195987097,
+              -7.479662875505866
+            ],
+            [
+              178.681369219761336,
+              -7.476598152706178
+            ],
+            [
+              178.679244730259825,
+              -7.475181825096493
+            ],
+            [
+              178.680775893526572,
+              -7.471373051740741
+            ],
+            [
+              178.670976446252155,
+              -7.462205201149934
+            ],
+            [
+              178.670478817922827,
+              -7.459640499589973
+            ],
+            [
+              178.666670048746283,
+              -7.461592735369746
+            ],
+            [
+              178.667531328375503,
+              -7.4635449708552
+            ],
+            [
+              178.666191560377996,
+              -7.465037856940588
+            ],
+            [
+              178.664835913791762,
+              -7.464485100202684
+            ],
+            [
+              178.663905413283999,
+              -7.460048603651031
+            ],
+            [
+              178.665666717129199,
+              -7.45855315524464
+            ],
+            [
+              178.666696913901262,
+              -7.460331077042285
+            ],
+            [
+              178.669039780381951,
+              -7.459051637797353
+            ],
+            [
+              178.665899342150084,
+              -7.458137752925679
+            ],
+            [
+              178.663490011402047,
+              -7.45994890712412
+            ],
+            [
+              178.663057993713551,
+              -7.463720760074589
+            ],
+            [
+              178.673554611606335,
+              -7.481189612107019
+            ],
+            [
+              178.677114188022699,
+              -7.480501983113125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Saniuta",
+        "shapeISO": "",
+        "shapeID": "33948139B55314492398689",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.678799524628687,
+              -7.490920206493906
+            ],
+            [
+              178.681439366990389,
+              -7.498212270500021
+            ],
+            [
+              178.686082648621465,
+              -7.499109712116309
+            ],
+            [
+              178.691103115326001,
+              -7.496456405274401
+            ],
+            [
+              178.693379233493999,
+              -7.4931040043645
+            ],
+            [
+              178.691903598641403,
+              -7.492366264000673
+            ],
+            [
+              178.692339367982953,
+              -7.490242962516972
+            ],
+            [
+              178.685293954137052,
+              -7.489977916588392
+            ],
+            [
+              178.681610093870006,
+              -7.489973959778684
+            ],
+            [
+              178.678799524628687,
+              -7.490920206493906
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Matagi",
+        "shapeISO": "",
+        "shapeID": "33948139B17363749661168",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.692339367982953,
+              -7.490242962516972
+            ],
+            [
+              178.693077544364172,
+              -7.488593380382415
+            ],
+            [
+              178.695764335092804,
+              -7.489804775826093
+            ],
+            [
+              178.697386775750601,
+              -7.488395886897043
+            ],
+            [
+              178.69546760327222,
+              -7.48405929149591
+            ],
+            [
+              178.688381428643993,
+              -7.477849656229508
+            ],
+            [
+              178.686102411800846,
+              -7.47959352138307
+            ],
+            [
+              178.683952569782036,
+              -7.47815414087772
+            ],
+            [
+              178.682208706654365,
+              -7.479021460093286
+            ],
+            [
+              178.682005717383504,
+              -7.480377799557332
+            ],
+            [
+              178.685488830498628,
+              -7.482285440026642
+            ],
+            [
+              178.687537177996575,
+              -7.486047667183374
+            ],
+            [
+              178.685293954137052,
+              -7.489977916588392
+            ],
+            [
+              178.692339367982953,
+              -7.490242962516972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Motufoua",
+        "shapeISO": "",
+        "shapeID": "33948139B1978289965587",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.693379233493999,
+              -7.4931040043645
+            ],
+            [
+              178.695764335092804,
+              -7.489804775826093
+            ],
+            [
+              178.693077544364172,
+              -7.488593380382415
+            ],
+            [
+              178.692339367982953,
+              -7.490242962516972
+            ],
+            [
+              178.691903598641403,
+              -7.492366264000673
+            ],
+            [
+              178.693379233493999,
+              -7.4931040043645
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Aulotu",
+        "shapeISO": "",
+        "shapeID": "33948139B63350704470627",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                178.378173350679987,
+                -7.929220683860406
+              ],
+              [
+                178.37924642622022,
+                -7.932674821748083
+              ],
+              [
+                178.383596214570758,
+                -7.932997459519801
+              ],
+              [
+                178.381526711743192,
+                -7.930150646914628
+              ],
+              [
+                178.378173350679987,
+                -7.929220683860406
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                178.375222392944465,
+                -8.062506473865925
+              ],
+              [
+                178.371619925059434,
+                -8.06428989984871
+              ],
+              [
+                178.374570882795069,
+                -8.066680437232748
+              ],
+              [
+                178.374379262162876,
+                -8.071309691653711
+              ],
+              [
+                178.378249998933001,
+                -8.074307295323901
+              ],
+              [
+                178.37985961224328,
+                -8.072827468444002
+              ],
+              [
+                178.38074106715132,
+                -8.06702194141949
+              ],
+              [
+                178.380089557001924,
+                -8.056624906927253
+              ],
+              [
+                178.381277604921422,
+                -8.052849275365238
+              ],
+              [
+                178.385608231208778,
+                -8.047859316335177
+              ],
+              [
+                178.385224989944419,
+                -8.040573486340479
+              ],
+              [
+                178.386681306748955,
+                -8.037385894555515
+              ],
+              [
+                178.395035966312093,
+                -8.026836305124393
+              ],
+              [
+                178.399098323714355,
+                -8.016058743855764
+              ],
+              [
+                178.395265911070737,
+                -8.024483481621605
+              ],
+              [
+                178.385838175967336,
+                -8.037082313079329
+              ],
+              [
+                178.384535155668516,
+                -8.041560116816429
+              ],
+              [
+                178.384381859162744,
+                -8.046872701189214
+              ],
+              [
+                178.381315929047844,
+                -8.050895040177867
+              ],
+              [
+                178.378920671145551,
+                -8.05964159226242
+              ],
+              [
+                178.375222392944465,
+                -8.062506473865925
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                178.31168185834548,
+                -8.028932367182799
+              ],
+              [
+                178.31436610060004,
+                -8.028954426078849
+              ],
+              [
+                178.315543407070948,
+                -8.03112764285637
+              ],
+              [
+                178.317757137300475,
+                -8.031346166209536
+              ],
+              [
+                178.314662946890024,
+                -8.026161383307743
+              ],
+              [
+                178.31168185834548,
+                -8.028932367182799
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Maneapa",
+        "shapeISO": "",
+        "shapeID": "33948139B65962219023050",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              178.314662946890024,
+              -8.026161383307743
+            ],
+            [
+              178.313938781288243,
+              -8.025273701805475
+            ],
+            [
+              178.311538835649486,
+              -8.026920875315611
+            ],
+            [
+              178.31168185834548,
+              -8.028932367182799
+            ],
+            [
+              178.314662946890024,
+              -8.026161383307743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Lofeagai",
+        "shapeISO": "",
+        "shapeID": "33948139B40181736549417",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.19561464618431,
+              -8.500859522799283
+            ],
+            [
+              179.192876211132443,
+              -8.48994991832828
+            ],
+            [
+              179.19187956450628,
+              -8.476035696013087
+            ],
+            [
+              179.183597481251098,
+              -8.457826085182541
+            ],
+            [
+              179.186475675210772,
+              -8.467667747832566
+            ],
+            [
+              179.190967051545528,
+              -8.47547265546231
+            ],
+            [
+              179.19213843465937,
+              -8.489108593314896
+            ],
+            [
+              179.19511328127831,
+              -8.501034334277122
+            ],
+            [
+              179.19561464618431,
+              -8.500859522799283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Teone",
+        "shapeISO": "",
+        "shapeID": "33948139B32813308345680",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.19511328127831,
+              -8.501034334277122
+            ],
+            [
+              179.198964900044132,
+              -8.513215704620029
+            ],
+            [
+              179.200259911203261,
+              -8.512692741664749
+            ],
+            [
+              179.19561464618431,
+              -8.500859522799283
+            ],
+            [
+              179.19511328127831,
+              -8.501034334277122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Fakaifou",
+        "shapeISO": "",
+        "shapeID": "33948139B58863011361490",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.198964900044132,
+              -8.513215704620029
+            ],
+            [
+              179.198666675533133,
+              -8.515531608770239
+            ],
+            [
+              179.20008422841812,
+              -8.516340985535008
+            ],
+            [
+              179.198880781653713,
+              -8.518755110134956
+            ],
+            [
+              179.200534926128142,
+              -8.519622046821961
+            ],
+            [
+              179.202212441692836,
+              -8.517498992494257
+            ],
+            [
+              179.200259911203261,
+              -8.512692741664749
+            ],
+            [
+              179.198964900044132,
+              -8.513215704620029
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Senala",
+        "shapeISO": "",
+        "shapeID": "33948139B62945669535509",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.198666675533133,
+              -8.515531608770239
+            ],
+            [
+              179.19657467464927,
+              -8.519464829264033
+            ],
+            [
+              179.200017310115186,
+              -8.522070959271019
+            ],
+            [
+              179.200534926128142,
+              -8.519622046821961
+            ],
+            [
+              179.198880781653713,
+              -8.518755110134956
+            ],
+            [
+              179.20008422841812,
+              -8.516340985535008
+            ],
+            [
+              179.198666675533133,
+              -8.515531608770239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Alapi",
+        "shapeISO": "",
+        "shapeID": "33948139B89877279250405",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.19657467464927,
+              -8.519464829264033
+            ],
+            [
+              179.194839159487685,
+              -8.522495918935549
+            ],
+            [
+              179.196548922568553,
+              -8.523804474586674
+            ],
+            [
+              179.198454019399861,
+              -8.521816266371083
+            ],
+            [
+              179.200017310115186,
+              -8.522070959271019
+            ],
+            [
+              179.19657467464927,
+              -8.519464829264033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Vaiaku",
+        "shapeISO": "",
+        "shapeID": "33948139B90753952930446",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.194839159487685,
+              -8.522495918935549
+            ],
+            [
+              179.190756021156005,
+              -8.529609095944908
+            ],
+            [
+              179.191591258015876,
+              -8.530299000044446
+            ],
+            [
+              179.195494966888248,
+              -8.52722727119656
+            ],
+            [
+              179.194183829294786,
+              -8.526339286861495
+            ],
+            [
+              179.196548922568553,
+              -8.523804474586674
+            ],
+            [
+              179.194839159487685,
+              -8.522495918935549
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Tekavatoetoe",
+        "shapeISO": "",
+        "shapeID": "33948139B21939917075159",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.190756021156005,
+              -8.529609095944908
+            ],
+            [
+              179.180017935446756,
+              -8.538235215803534
+            ],
+            [
+              179.173092100802705,
+              -8.540304523418486
+            ],
+            [
+              179.180972349296781,
+              -8.538522384863093
+            ],
+            [
+              179.191591258015876,
+              -8.530299000044446
+            ],
+            [
+              179.190756021156005,
+              -8.529609095944908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Amatuku",
+        "shapeISO": "",
+        "shapeID": "33948139B56482172223840",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                179.168974950320489,
+                -8.437136800125957
+              ],
+              [
+                179.173404473585606,
+                -8.441806021524329
+              ],
+              [
+                179.171621158806801,
+                -8.437597010675907
+              ],
+              [
+                179.168974950320489,
+                -8.437136800125957
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                179.166096689092655,
+                -8.433508390494463
+              ],
+              [
+                179.165459595322545,
+                -8.43425591385137
+              ],
+              [
+                179.167082060790364,
+                -8.435173328880298
+              ],
+              [
+                179.167387865800009,
+                -8.43383118467132
+              ],
+              [
+                179.166096689092655,
+                -8.433508390494463
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                179.123003666484124,
+                -8.42676369111517
+              ],
+              [
+                179.118594977595137,
+                -8.428666477841823
+              ],
+              [
+                179.123105601487339,
+                -8.428700456176227
+              ],
+              [
+                179.123003666484124,
+                -8.42676369111517
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Funafala",
+        "shapeISO": "",
+        "shapeID": "33948139B32530222463199",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                179.101493841341892,
+                -8.626925827948723
+              ],
+              [
+                179.096863031672541,
+                -8.618878759982547
+              ],
+              [
+                179.096687221294331,
+                -8.612938230766105
+              ],
+              [
+                179.096095020216239,
+                -8.618045975573533
+              ],
+              [
+                179.100647570475246,
+                -8.627632249786403
+              ],
+              [
+                179.099713002658007,
+                -8.630306413332713
+              ],
+              [
+                179.10302563018007,
+                -8.631759159306917
+              ],
+              [
+                179.101493841341892,
+                -8.626925827948723
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                179.149914528960181,
+                -8.554827407308993
+              ],
+              [
+                179.140825324506977,
+                -8.559720287463245
+              ],
+              [
+                179.147417121381466,
+                -8.558004381575822
+              ],
+              [
+                179.149914528960181,
+                -8.554827407308993
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Pepesala",
+        "shapeISO": "",
+        "shapeID": "33948139B49263652760429",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.809172466544368,
+              -9.377440885424802
+            ],
+            [
+              179.810398195016489,
+              -9.379672746743347
+            ],
+            [
+              179.811543452621066,
+              -9.379016228295283
+            ],
+            [
+              179.809223758048518,
+              -9.373968332117606
+            ],
+            [
+              179.810766572547521,
+              -9.367806178029991
+            ],
+            [
+              179.809389586196687,
+              -9.368251458755822
+            ],
+            [
+              179.807860566832261,
+              -9.373182557248244
+            ],
+            [
+              179.809028738409097,
+              -9.375466917088005
+            ],
+            [
+              179.809172466544368,
+              -9.377440885424802
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Nukualofa",
+        "shapeISO": "",
+        "shapeID": "33948139B78407922275584",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.809389586196687,
+              -9.368251458755822
+            ],
+            [
+              179.807377396257777,
+              -9.371220821130596
+            ],
+            [
+              179.80770766487197,
+              -9.373492948880497
+            ],
+            [
+              179.809062376917296,
+              -9.375994429928319
+            ],
+            [
+              179.808625077385727,
+              -9.377456175712283
+            ],
+            [
+              179.809172466544368,
+              -9.377440885424802
+            ],
+            [
+              179.809028738409097,
+              -9.375466917088005
+            ],
+            [
+              179.807860566832261,
+              -9.373182557248244
+            ],
+            [
+              179.809389586196687,
+              -9.368251458755822
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Niulakita",
+        "shapeISO": "",
+        "shapeID": "33948139B18258298455850",
+        "shapeGroup": "TUV",
+        "shapeType": "ADM2",
+        "country_iso3": "TUV",
+        "country_name": "Tuvalu",
+        "adm_level": "ADM2",
+        "geoboundaries_release": "gbOpen",
+        "boundary_id": "TUV-ADM2-33948139",
+        "boundary_year": "2017",
+        "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179.469903407560139,
+              -10.789102605743967
+            ],
+            [
+              179.469292485083372,
+              -10.789818688190508
+            ],
+            [
+              179.471931470395305,
+              -10.791290913247593
+            ],
+            [
+              179.472372135738254,
+              -10.790339475069208
+            ],
+            [
+              179.469903407560139,
+              -10.789102605743967
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "geoboundaries": {
+    "country_iso3": "TUV",
+    "country_name": "Tuvalu",
+    "adm_level": "ADM2",
+    "geoboundaries_release": "gbOpen",
+    "boundary_id": "TUV-ADM2-33948139",
+    "boundary_year": "2017",
+    "boundary_license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM2/geoBoundaries-TUV-ADM2_simplified.geojson"
+  }
+}

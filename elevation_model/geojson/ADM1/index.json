@@ -1,0 +1,2106 @@
+{
+  "adm_level": "ADM1",
+  "folder": "ADM1",
+  "countries": [
+    {
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "release": "gbOpen",
+      "boundary_id": "AFG-ADM1-12653393",
+      "year": "2007",
+      "license": "Public Domain",
+      "file": "ADM1/AFG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AFG/ADM1/geoBoundaries-AFG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "release": "gbOpen",
+      "boundary_id": "AGO-ADM1-26408823",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/AGO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AGO/ADM1/geoBoundaries-AGO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "release": "gbOpen",
+      "boundary_id": "ALB-ADM1-10019604",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/ALB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ALB/ADM1/geoBoundaries-ALB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "AND",
+      "name": "Andorra",
+      "release": "gbOpen",
+      "boundary_id": "AND-ADM1-23515209",
+      "year": "2007",
+      "license": "Public Domain",
+      "file": "ADM1/AND.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AND/ADM1/geoBoundaries-AND-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "release": "gbOpen",
+      "boundary_id": "ARE-ADM1-86790563",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/ARE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ARE/ADM1/geoBoundaries-ARE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "release": "gbOpen",
+      "boundary_id": "ARG-ADM1-19177384",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/ARG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ARG/ADM1/geoBoundaries-ARG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "release": "gbOpen",
+      "boundary_id": "ARM-ADM1-6114869",
+      "year": "2005",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/ARM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ARM/ADM1/geoBoundaries-ARM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ATG",
+      "name": "Antigua and Barbuda",
+      "release": "gbOpen",
+      "boundary_id": "ATG-ADM1-74100532",
+      "year": "2009",
+      "license": "Public Domain",
+      "file": "ADM1/ATG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATG/ADM1/geoBoundaries-ATG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "release": "gbOpen",
+      "boundary_id": "AUS-ADM1-82085004",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/AUS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AUS/ADM1/geoBoundaries-AUS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "release": "gbOpen",
+      "boundary_id": "AUT-ADM1-97560089",
+      "year": "2017",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/AUT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AUT/ADM1/geoBoundaries-AUT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "AZE",
+      "name": "Azerbaijan",
+      "release": "gbOpen",
+      "boundary_id": "AZE-ADM1-63332228",
+      "year": "2021",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/AZE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AZE/ADM1/geoBoundaries-AZE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "release": "gbOpen",
+      "boundary_id": "BDI-ADM1-87207978",
+      "year": "2014",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/BDI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BDI/ADM1/geoBoundaries-BDI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "release": "gbOpen",
+      "boundary_id": "BEL-ADM1-27649430",
+      "year": "2022",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/BEL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "release": "gbOpen",
+      "boundary_id": "BEN-ADM1-11314189",
+      "year": "2012",
+      "license": "Public Domain",
+      "file": "ADM1/BEN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BEN/ADM1/geoBoundaries-BEN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "release": "gbOpen",
+      "boundary_id": "BFA-ADM1-92566538",
+      "year": "2017",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/BFA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BFA/ADM1/geoBoundaries-BFA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "release": "gbOpen",
+      "boundary_id": "BGD-ADM1-32408957",
+      "year": "2015",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/BGD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BGD/ADM1/geoBoundaries-BGD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BGR",
+      "name": "Bulgaria",
+      "release": "gbOpen",
+      "boundary_id": "BGR-ADM1-22928101",
+      "year": "2019",
+      "license": "Public Domain",
+      "file": "ADM1/BGR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BGR/ADM1/geoBoundaries-BGR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BHR",
+      "name": "Bahrain",
+      "release": "gbOpen",
+      "boundary_id": "BHR-ADM1-46075475",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/BHR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BHR/ADM1/geoBoundaries-BHR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BHS",
+      "name": "Bahamas",
+      "release": "gbOpen",
+      "boundary_id": "BHS-ADM1-57655419",
+      "year": "09-09-2017 to 24-08-2020",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/BHS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BHS/ADM1/geoBoundaries-BHS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "release": "gbOpen",
+      "boundary_id": "BIH-ADM1-54001226",
+      "year": "2013",
+      "license": "Public Domain",
+      "file": "ADM1/BIH.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/BIH/ADM1/geoBoundaries-BIH-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BLR",
+      "name": "Belarus",
+      "release": "gbOpen",
+      "boundary_id": "BLR-ADM1-45462678",
+      "year": "2005",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/BLR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BLR/ADM1/geoBoundaries-BLR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BLZ",
+      "name": "Belize",
+      "release": "gbOpen",
+      "boundary_id": "BLZ-ADM1-66346737",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/BLZ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BLZ/ADM1/geoBoundaries-BLZ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BMU",
+      "name": "Bermuda",
+      "release": "gbHumanitarian",
+      "boundary_id": "BMU-ADM1-20009248",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/BMU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/BMU/ADM1/geoBoundaries-BMU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia (Plurinational State of)",
+      "release": "gbOpen",
+      "boundary_id": "BOL-ADM1-26024454",
+      "year": "2015",
+      "license": "Public Domain",
+      "file": "ADM1/BOL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BOL/ADM1/geoBoundaries-BOL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "release": "gbOpen",
+      "boundary_id": "BRA-ADM1-14911670",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/BRA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BRB",
+      "name": "Barbados",
+      "release": "gbOpen",
+      "boundary_id": "BRB-ADM1-18249212",
+      "year": "2005",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/BRB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRB/ADM1/geoBoundaries-BRB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BRN",
+      "name": "Brunei Darussalam",
+      "release": "gbOpen",
+      "boundary_id": "BRN-ADM1-89281809",
+      "year": "2011",
+      "license": "Public Domain",
+      "file": "ADM1/BRN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRN/ADM1/geoBoundaries-BRN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BTN",
+      "name": "Bhutan",
+      "release": "gbOpen",
+      "boundary_id": "BTN-ADM1-66845921",
+      "year": "2010",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/BTN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BTN/ADM1/geoBoundaries-BTN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "release": "gbOpen",
+      "boundary_id": "BWA-ADM1-57670837",
+      "year": "2017",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/BWA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BWA/ADM1/geoBoundaries-BWA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "release": "gbOpen",
+      "boundary_id": "CAF-ADM1-63714938",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/CAF.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CAF/ADM1/geoBoundaries-CAF-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "release": "gbOpen",
+      "boundary_id": "CAN-ADM1-82249235",
+      "year": "2023",
+      "license": "Open Government Canada 2.0",
+      "file": "ADM1/CAN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/41af8f1/releaseData/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "release": "gbOpen",
+      "boundary_id": "CHE-ADM1-70761945",
+      "year": "2022",
+      "license": "Federal Office of Topography swisstopo License",
+      "file": "ADM1/CHE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHE/ADM1/geoBoundaries-CHE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "release": "gbOpen",
+      "boundary_id": "CHL-ADM1-47653553",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/CHL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHL/ADM1/geoBoundaries-CHL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "release": "gbOpen",
+      "boundary_id": "CHN-ADM1-43563684",
+      "year": "2019",
+      "license": "Public Domain",
+      "file": "ADM1/CHN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHN/ADM1/geoBoundaries-CHN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "release": "gbOpen",
+      "boundary_id": "CIV-ADM1-83157122",
+      "year": "2016",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/CIV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CIV/ADM1/geoBoundaries-CIV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "release": "gbOpen",
+      "boundary_id": "CMR-ADM1-27767025",
+      "year": "2016",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/CMR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CMR/ADM1/geoBoundaries-CMR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "COD",
+      "name": "Democratic Republic of the Congo",
+      "release": "gbOpen",
+      "boundary_id": "COD-ADM1-28894549",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/COD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COD/ADM1/geoBoundaries-COD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "COG",
+      "name": "Congo",
+      "release": "gbOpen",
+      "boundary_id": "COG-ADM1-67827341",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/COG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "COL",
+      "name": "Colombia",
+      "release": "gbOpen",
+      "boundary_id": "COL-ADM1-13589884",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/COL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "release": "gbOpen",
+      "boundary_id": "COM-ADM1-22816118",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/COM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COM/ADM1/geoBoundaries-COM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CPV",
+      "name": "Cabo Verde",
+      "release": "gbOpen",
+      "boundary_id": "CPV-ADM1-35879248",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/CPV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CPV/ADM1/geoBoundaries-CPV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "release": "gbOpen",
+      "boundary_id": "CRI-ADM1-80129987",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/CRI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CRI/ADM1/geoBoundaries-CRI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CUB",
+      "name": "Cuba",
+      "release": "gbOpen",
+      "boundary_id": "CUB-ADM1-62585838",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/CUB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CUB/ADM1/geoBoundaries-CUB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CYM",
+      "name": "Cayman Islands",
+      "release": "gbHumanitarian",
+      "boundary_id": "CYM-ADM1-29945783",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/CYM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/CYM/ADM1/geoBoundaries-CYM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CYP",
+      "name": "Cyprus",
+      "release": "gbOpen",
+      "boundary_id": "CYP-ADM1-96831152",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/CYP.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CYP/ADM1/geoBoundaries-CYP-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "release": "gbOpen",
+      "boundary_id": "CZE-ADM1-73172107",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/CZE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "release": "gbOpen",
+      "boundary_id": "DEU-ADM1-10402087",
+      "year": "2021",
+      "license": "Data license Germany - Attribution - Version 2.0",
+      "file": "ADM1/DEU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DJI",
+      "name": "Djibouti",
+      "release": "gbOpen",
+      "boundary_id": "DJI-ADM1-25444519",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/DJI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DJI/ADM1/geoBoundaries-DJI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DMA",
+      "name": "Dominica",
+      "release": "gbOpen",
+      "boundary_id": "DMA-ADM1-96108325",
+      "year": "2005",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/DMA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DMA/ADM1/geoBoundaries-DMA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "release": "gbOpen",
+      "boundary_id": "DNK-ADM1-84455774",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/DNK.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DNK/ADM1/geoBoundaries-DNK-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DOM",
+      "name": "Dominican Republic",
+      "release": "gbOpen",
+      "boundary_id": "DOM-ADM1-93820187",
+      "year": "2022",
+      "license": "Public Domain",
+      "file": "ADM1/DOM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DOM/ADM1/geoBoundaries-DOM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "release": "gbOpen",
+      "boundary_id": "DZA-ADM1-43142294",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/DZA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DZA/ADM1/geoBoundaries-DZA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ECU",
+      "name": "Ecuador",
+      "release": "gbOpen",
+      "boundary_id": "ECU-ADM1-780006",
+      "year": "2011",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/ECU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ECU/ADM1/geoBoundaries-ECU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "release": "gbOpen",
+      "boundary_id": "EGY-ADM1-46179711",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/EGY.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/EGY/ADM1/geoBoundaries-EGY-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "release": "gbOpen",
+      "boundary_id": "ERI-ADM1-12472421",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/ERI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ERI/ADM1/geoBoundaries-ERI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ESH",
+      "name": "Western Sahara",
+      "release": "gbHumanitarian",
+      "boundary_id": "ESH-ADM1-65221377",
+      "year": "2021",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/ESH.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/ESH/ADM1/geoBoundaries-ESH-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "release": "gbOpen",
+      "boundary_id": "ESP-ADM1-25490228",
+      "year": "2017",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/ESP.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "release": "gbOpen",
+      "boundary_id": "EST-ADM1-21999144",
+      "year": "2016",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/EST.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "release": "gbOpen",
+      "boundary_id": "ETH-ADM1-75662566",
+      "year": "2016",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/ETH.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ETH/ADM1/geoBoundaries-ETH-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "release": "gbOpen",
+      "boundary_id": "FIN-ADM1-49019192",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/FIN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FIN/ADM1/geoBoundaries-FIN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "FJI",
+      "name": "Fiji",
+      "release": "gbOpen",
+      "boundary_id": "FJI-ADM1-53030831",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/FJI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FJI/ADM1/geoBoundaries-FJI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "release": "gbOpen",
+      "boundary_id": "FRA-ADM1-19338628",
+      "year": "2022",
+      "license": "Etalab Open License 2.0",
+      "file": "ADM1/FRA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FRA/ADM1/geoBoundaries-FRA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "FSM",
+      "name": "Micronesia (Fed. States of)",
+      "release": "gbOpen",
+      "boundary_id": "FSM-ADM1-64989084",
+      "year": "2019",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/FSM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FSM/ADM1/geoBoundaries-FSM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "release": "gbOpen",
+      "boundary_id": "GAB-ADM1-98808126",
+      "year": "2005",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "file": "ADM1/GAB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GAB/ADM1/geoBoundaries-GAB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "release": "gbOpen",
+      "boundary_id": "GBR-ADM1-14339913",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/GBR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GBR/ADM1/geoBoundaries-GBR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GEO",
+      "name": "Georgia",
+      "release": "gbOpen",
+      "boundary_id": "GEO-ADM1-13066534",
+      "year": "2015",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/GEO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GEO/ADM1/geoBoundaries-GEO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "release": "gbOpen",
+      "boundary_id": "GHA-ADM1-69750345",
+      "year": "2021",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/GHA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GHA/ADM1/geoBoundaries-GHA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "release": "gbOpen",
+      "boundary_id": "GIN-ADM1-385441",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/GIN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GIN/ADM1/geoBoundaries-GIN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GLP",
+      "name": "Guadeloupe",
+      "release": "gbHumanitarian",
+      "boundary_id": "GLP-ADM1-9157937",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/GLP.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/GLP/ADM1/geoBoundaries-GLP-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "release": "gbOpen",
+      "boundary_id": "GMB-ADM1-31243875",
+      "year": "2020",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/GMB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GMB/ADM1/geoBoundaries-GMB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "release": "gbOpen",
+      "boundary_id": "GNB-ADM1-76643164",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/GNB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GNB/ADM1/geoBoundaries-GNB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GNQ",
+      "name": "Equatorial Guinea",
+      "release": "gbOpen",
+      "boundary_id": "GNQ-ADM1-51917635",
+      "year": "2016",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/GNQ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GNQ/ADM1/geoBoundaries-GNQ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "release": "gbOpen",
+      "boundary_id": "GRC-ADM1-93993887",
+      "year": "2016",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/GRC.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GRC/ADM1/geoBoundaries-GRC-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GRD",
+      "name": "Grenada",
+      "release": "gbOpen",
+      "boundary_id": "GRD-ADM1-93511190",
+      "year": "2017",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/GRD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GRD/ADM1/geoBoundaries-GRD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GRL",
+      "name": "Greenland",
+      "release": "gbOpen",
+      "boundary_id": "GRL-ADM1-42512837",
+      "year": "2020",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "file": "ADM1/GRL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GRL/ADM1/geoBoundaries-GRL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala",
+      "release": "gbOpen",
+      "boundary_id": "GTM-ADM1-53557124",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/GTM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GTM/ADM1/geoBoundaries-GTM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GUF",
+      "name": "French Guiana",
+      "release": "gbHumanitarian",
+      "boundary_id": "GUF-ADM1-59301056",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/GUF.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/GUF/ADM1/geoBoundaries-GUF-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "GUY",
+      "name": "Guyana",
+      "release": "gbOpen",
+      "boundary_id": "GUY-ADM1-73500413",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/GUY.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GUY/ADM1/geoBoundaries-GUY-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras",
+      "release": "gbOpen",
+      "boundary_id": "HND-ADM1-10453824",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/HND.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HND/ADM1/geoBoundaries-HND-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "HRV",
+      "name": "Croatia",
+      "release": "gbOpen",
+      "boundary_id": "HRV-ADM1-27960609",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/HRV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HRV/ADM1/geoBoundaries-HRV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "release": "gbOpen",
+      "boundary_id": "HTI-ADM1-49955354",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/HTI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HTI/ADM1/geoBoundaries-HTI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "release": "gbOpen",
+      "boundary_id": "HUN-ADM1-22733592",
+      "year": "2011",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/HUN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HUN/ADM1/geoBoundaries-HUN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "release": "gbOpen",
+      "boundary_id": "IDN-ADM1-65028918",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/IDN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "release": "gbOpen",
+      "boundary_id": "IND-ADM0-90661403",
+      "year": "2011",
+      "license": "Creative Commons Attribution 2.5 India (CC BY 2.5 IN)",
+      "file": "ADM1/IND.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM1/geoBoundaries-IND-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "release": "gbOpen",
+      "boundary_id": "IRL-ADM1-36931253",
+      "year": "2022",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/IRL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IRL/ADM1/geoBoundaries-IRL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran (Islamic Republic of)",
+      "release": "gbOpen",
+      "boundary_id": "IRN-ADM1-17685810",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/IRN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IRN/ADM1/geoBoundaries-IRN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "IRQ",
+      "name": "Iraq",
+      "release": "gbOpen",
+      "boundary_id": "IRQ-ADM1-90741666",
+      "year": "2022",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/IRQ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IRQ/ADM1/geoBoundaries-IRQ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ISL",
+      "name": "Iceland",
+      "release": "gbOpen",
+      "boundary_id": "ISL-ADM1-53860390",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/ISL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ISL/ADM1/geoBoundaries-ISL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "release": "gbOpen",
+      "boundary_id": "ISR-ADM1-19161824",
+      "year": "2006",
+      "license": "Public Domain",
+      "file": "ADM1/ISR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ISR/ADM1/geoBoundaries-ISR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "release": "gbOpen",
+      "boundary_id": "ITA-ADM1-72843720",
+      "year": "2023",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/ITA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ITA/ADM1/geoBoundaries-ITA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "release": "gbOpen",
+      "boundary_id": "JAM-ADM1-11528761",
+      "year": "2011",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/JAM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/JAM/ADM1/geoBoundaries-JAM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "JOR",
+      "name": "Jordan",
+      "release": "gbOpen",
+      "boundary_id": "JOR-ADM1-50493656",
+      "year": "2006",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "file": "ADM1/JOR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/JOR/ADM1/geoBoundaries-JOR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "release": "gbOpen",
+      "boundary_id": "JPN-ADM1-47310658",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/JPN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/JPN/ADM1/geoBoundaries-JPN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KAZ",
+      "name": "Kazakhstan",
+      "release": "gbOpen",
+      "boundary_id": "KAZ-ADM1-16772668",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/KAZ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KAZ/ADM1/geoBoundaries-KAZ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "release": "gbOpen",
+      "boundary_id": "KEN-ADM1-32016919",
+      "year": "2020",
+      "license": "Public Domain",
+      "file": "ADM1/KEN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KEN/ADM1/geoBoundaries-KEN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KGZ",
+      "name": "Kyrgyzstan",
+      "release": "gbOpen",
+      "boundary_id": "KGZ-ADM1-38789647",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/KGZ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KGZ/ADM1/geoBoundaries-KGZ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "release": "gbOpen",
+      "boundary_id": "KHM-ADM1-37992800",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/KHM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KHM/ADM1/geoBoundaries-KHM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KIR",
+      "name": "Kiribati",
+      "release": "gbOpen",
+      "boundary_id": "KIR-ADM1-97431129",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/KIR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KIR/ADM1/geoBoundaries-KIR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "release": "gbOpen",
+      "boundary_id": "KNA-ADM1-52472329",
+      "year": "2021",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/KNA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KNA/ADM1/geoBoundaries-KNA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KOR",
+      "name": "Republic of Korea",
+      "release": "gbOpen",
+      "boundary_id": "KOR-ADM1-68945753",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/KOR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KOR/ADM1/geoBoundaries-KOR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "release": "gbOpen",
+      "boundary_id": "KWT-ADM1-60633882",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/KWT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KWT/ADM1/geoBoundaries-KWT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LAO",
+      "name": "Lao People's Democratic Republic",
+      "release": "gbOpen",
+      "boundary_id": "LAO-ADM1-31783359",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LAO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LAO/ADM1/geoBoundaries-LAO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LBN",
+      "name": "Lebanon",
+      "release": "gbOpen",
+      "boundary_id": "LBN-ADM1-68408151",
+      "year": "2017",
+      "license": "Public Domain",
+      "file": "ADM1/LBN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LBN/ADM1/geoBoundaries-LBN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "release": "gbOpen",
+      "boundary_id": "LBR-ADM1-1627179",
+      "year": "2021",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/LBR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LBR/ADM1/geoBoundaries-LBR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "release": "gbOpen",
+      "boundary_id": "LBY-ADM1-10800210",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/LBY.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LBY/ADM1/geoBoundaries-LBY-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LCA",
+      "name": "Saint Lucia",
+      "release": "gbOpen",
+      "boundary_id": "LCA-ADM1-63095687",
+      "year": "2015",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/LCA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LCA/ADM1/geoBoundaries-LCA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LIE",
+      "name": "Liechtenstein",
+      "release": "gbOpen",
+      "boundary_id": "LIE-ADM1-41692755",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LIE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LIE/ADM1/geoBoundaries-LIE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "release": "gbOpen",
+      "boundary_id": "LKA-ADM1-99731895",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LKA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LKA/ADM1/geoBoundaries-LKA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "release": "gbOpen",
+      "boundary_id": "LSO-ADM1-63558799",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LSO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LSO/ADM1/geoBoundaries-LSO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "release": "gbOpen",
+      "boundary_id": "LTU-ADM1-39236102",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LTU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LTU/ADM1/geoBoundaries-LTU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LUX",
+      "name": "Luxembourg",
+      "release": "gbOpen",
+      "boundary_id": "LUX-ADM1-76397094",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/LUX.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LUX/ADM1/geoBoundaries-LUX-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "LVA",
+      "name": "Latvia",
+      "release": "gbOpen",
+      "boundary_id": "LVA-ADM1-71098776",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/LVA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LVA/ADM1/geoBoundaries-LVA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "release": "gbOpen",
+      "boundary_id": "MAR-ADM1-70788906",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MAR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MAR/ADM1/geoBoundaries-MAR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MCO",
+      "name": "Monaco",
+      "release": "gbOpen",
+      "boundary_id": "MCO-ADM1-64170238",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MCO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM1/geoBoundaries-MCO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MDA",
+      "name": "Republic of Moldova",
+      "release": "gbOpen",
+      "boundary_id": "MDA-ADM1-25212430",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/MDA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MDA/ADM1/geoBoundaries-MDA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "release": "gbOpen",
+      "boundary_id": "MDG-ADM1-27540722",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MDG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MDG/ADM1/geoBoundaries-MDG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MDV",
+      "name": "Maldives",
+      "release": "gbOpen",
+      "boundary_id": "MDV-ADM1-51498476",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MDV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MDV/ADM1/geoBoundaries-MDV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "release": "gbOpen",
+      "boundary_id": "MEX-ADM1-31927357",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/MEX.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/MEX/ADM1/geoBoundaries-MEX-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MHL",
+      "name": "Marshall Islands",
+      "release": "gbOpen",
+      "boundary_id": "MHL-ADM1-77969171",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MHL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MHL/ADM1/geoBoundaries-MHL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MKD",
+      "name": "North Macedonia",
+      "release": "gbOpen",
+      "boundary_id": "MKD-ADM1-19869673",
+      "year": "2016",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/MKD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MKD/ADM1/geoBoundaries-MKD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "release": "gbOpen",
+      "boundary_id": "MLI-ADM1-92416918",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/MLI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MLI/ADM1/geoBoundaries-MLI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MLT",
+      "name": "Malta",
+      "release": "gbOpen",
+      "boundary_id": "MLT-ADM1-83640313",
+      "year": "2022",
+      "license": "Public Domain",
+      "file": "ADM1/MLT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MLT/ADM1/geoBoundaries-MLT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "release": "gbOpen",
+      "boundary_id": "MMR-ADM1-20573499",
+      "year": "2019",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/MMR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MMR/ADM1/geoBoundaries-MMR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MNE",
+      "name": "Montenegro",
+      "release": "gbOpen",
+      "boundary_id": "MNE-ADM1-59799669",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MNE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MNE/ADM1/geoBoundaries-MNE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MNG",
+      "name": "Mongolia",
+      "release": "gbOpen",
+      "boundary_id": "MNG-ADM1-14279143",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MNG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MNG/ADM1/geoBoundaries-MNG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "release": "gbOpen",
+      "boundary_id": "MOZ-ADM1-27363107",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MOZ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MOZ/ADM1/geoBoundaries-MOZ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "release": "gbOpen",
+      "boundary_id": "MRT-ADM1-64602211",
+      "year": "2015",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "file": "ADM1/MRT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MRT/ADM1/geoBoundaries-MRT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MSR",
+      "name": "Montserrat",
+      "release": "gbHumanitarian",
+      "boundary_id": "MSR-ADM1-77502921",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/MSR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/MSR/ADM1/geoBoundaries-MSR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MTQ",
+      "name": "Martinique",
+      "release": "gbHumanitarian",
+      "boundary_id": "MTQ-ADM1-9961083",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/MTQ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/MTQ/ADM1/geoBoundaries-MTQ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MUS",
+      "name": "Mauritius",
+      "release": "gbOpen",
+      "boundary_id": "MUS-ADM1-65221844",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MUS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MUS/ADM1/geoBoundaries-MUS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "release": "gbOpen",
+      "boundary_id": "MWI-ADM1-82672581",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MWI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MWI/ADM1/geoBoundaries-MWI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "release": "gbOpen",
+      "boundary_id": "MYS-ADM1-15666254",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/MYS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "release": "gbOpen",
+      "boundary_id": "NAM-ADM1-33880854",
+      "year": "2022",
+      "license": "Public Domain",
+      "file": "ADM1/NAM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NAM/ADM1/geoBoundaries-NAM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "release": "gbOpen",
+      "boundary_id": "NER-ADM1-87150794",
+      "year": "2012",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/NER.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NER/ADM1/geoBoundaries-NER-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "release": "gbOpen",
+      "boundary_id": "NGA-ADM1-27671186",
+      "year": "2022",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/NGA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "release": "gbOpen",
+      "boundary_id": "NIC-ADM1-94367503",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/NIC.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NIC/ADM1/geoBoundaries-NIC-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NIU",
+      "name": "Niue",
+      "release": "gbOpen",
+      "boundary_id": "NIU-ADM1-93272968",
+      "year": "2020",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/NIU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NIU/ADM1/geoBoundaries-NIU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "release": "gbOpen",
+      "boundary_id": "NLD-ADM1-6811986",
+      "year": "2022",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "file": "ADM1/NLD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NLD/ADM1/geoBoundaries-NLD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "release": "gbOpen",
+      "boundary_id": "NOR-ADM1-71437522",
+      "year": "2022",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/NOR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NOR/ADM1/geoBoundaries-NOR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "release": "gbOpen",
+      "boundary_id": "NPL-ADM1-38925275",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/NPL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NPL/ADM1/geoBoundaries-NPL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NRU",
+      "name": "Nauru",
+      "release": "gbOpen",
+      "boundary_id": "NRU-ADM1-42797286",
+      "year": "2005",
+      "license": "Public Domain",
+      "file": "ADM1/NRU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NRU/ADM1/geoBoundaries-NRU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "release": "gbOpen",
+      "boundary_id": "NZL-ADM1-40311993",
+      "year": "2017",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/NZL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NZL/ADM1/geoBoundaries-NZL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "OMN",
+      "name": "Oman",
+      "release": "gbOpen",
+      "boundary_id": "OMN-ADM1-34121849",
+      "year": "2010",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/OMN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/OMN/ADM1/geoBoundaries-OMN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "release": "gbOpen",
+      "boundary_id": "PAK-ADM1-70912109",
+      "year": "2019",
+      "license": "Public Domain",
+      "file": "ADM1/PAK.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAK/ADM1/geoBoundaries-PAK-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "release": "gbOpen",
+      "boundary_id": "PAN-ADM1-82927092",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/PAN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAN/ADM1/geoBoundaries-PAN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PER",
+      "name": "Peru",
+      "release": "gbOpen",
+      "boundary_id": "PER-ADM1-1875124",
+      "year": "2008",
+      "license": "Public Domain",
+      "file": "ADM1/PER.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "release": "gbOpen",
+      "boundary_id": "PHL-ADM1-36201628",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/PHL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/41af8f1/releaseData/gbOpen/PHL/ADM1/geoBoundaries-PHL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PLW",
+      "name": "Palau",
+      "release": "gbOpen",
+      "boundary_id": "PLW-ADM1-51375826",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/PLW.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PLW/ADM1/geoBoundaries-PLW-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "release": "gbOpen",
+      "boundary_id": "PNG-ADM1-602756",
+      "year": "2019",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/PNG.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PNG/ADM1/geoBoundaries-PNG-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "release": "gbOpen",
+      "boundary_id": "POL-ADM1-17162690",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/POL.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/POL/ADM1/geoBoundaries-POL-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PRI",
+      "name": "Puerto Rico",
+      "release": "gbHumanitarian",
+      "boundary_id": "PRI-ADM1-38761261",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/PRI.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/PRI/ADM1/geoBoundaries-PRI-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PRK",
+      "name": "Dem. People's Republic of Korea",
+      "release": "gbOpen",
+      "boundary_id": "PRK-ADM1-3916807",
+      "year": "2018",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/PRK.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PRK/ADM1/geoBoundaries-PRK-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "release": "gbOpen",
+      "boundary_id": "PRT-ADM1-24955722",
+      "year": "2016",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/PRT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PRT/ADM1/geoBoundaries-PRT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "release": "gbOpen",
+      "boundary_id": "PRY-ADM1-63826900",
+      "year": "2012",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/PRY.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PRY/ADM1/geoBoundaries-PRY-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "PSE",
+      "name": "State of Palestine",
+      "release": "gbOpen",
+      "boundary_id": "PSE-ADM1-83478781",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/PSE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PSE/ADM1/geoBoundaries-PSE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "QAT",
+      "name": "Qatar",
+      "release": "gbOpen",
+      "boundary_id": "QAT-ADM1-59647477",
+      "year": "2015",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/QAT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/QAT/ADM1/geoBoundaries-QAT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "release": "gbOpen",
+      "boundary_id": "ROU-ADM1-36066543",
+      "year": "2017",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/ROU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ROU/ADM1/geoBoundaries-ROU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russian Federation",
+      "release": "gbOpen",
+      "boundary_id": "RUS-ADM1-28173009",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/RUS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "release": "gbOpen",
+      "boundary_id": "RWA-ADM1-91480417",
+      "year": "2020",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/RWA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM1/geoBoundaries-RWA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "release": "gbOpen",
+      "boundary_id": "SAU-ADM1-25081817",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SAU.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SAU/ADM1/geoBoundaries-SAU-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "release": "gbOpen",
+      "boundary_id": "SDN-ADM1-86620642",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SDN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SDN/ADM1/geoBoundaries-SDN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "release": "gbOpen",
+      "boundary_id": "SEN-ADM1-71046170",
+      "year": "2019",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SEN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SEN/ADM1/geoBoundaries-SEN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "release": "gbOpen",
+      "boundary_id": "SGP-ADM1-49756563",
+      "year": "2016",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SGP.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SGP/ADM1/geoBoundaries-SGP-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SLB",
+      "name": "Solomon Islands",
+      "release": "gbOpen",
+      "boundary_id": "SLB-ADM1-17018030",
+      "year": "2021",
+      "license": "Public Domain",
+      "file": "ADM1/SLB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SLB/ADM1/geoBoundaries-SLB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "release": "gbOpen",
+      "boundary_id": "SLE-ADM1-38320839",
+      "year": "2014",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SLE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SLE/ADM1/geoBoundaries-SLE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SLV",
+      "name": "El Salvador",
+      "release": "gbOpen",
+      "boundary_id": "SLV-ADM1-98794003",
+      "year": "2021",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/SLV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SLV/ADM1/geoBoundaries-SLV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SMR",
+      "name": "San Marino",
+      "release": "gbOpen",
+      "boundary_id": "SMR-ADM1-276375",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SMR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SMR/ADM1/geoBoundaries-SMR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SOM",
+      "name": "Somalia",
+      "release": "gbOpen",
+      "boundary_id": "SOM-ADM1-83879307",
+      "year": "2015",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SOM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SOM/ADM1/geoBoundaries-SOM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SRB",
+      "name": "Serbia",
+      "release": "gbOpen",
+      "boundary_id": "SRB-ADM1-41074048",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SRB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SRB/ADM1/geoBoundaries-SRB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SSD",
+      "name": "South Sudan",
+      "release": "gbOpen",
+      "boundary_id": "SSD-ADM1-48771326",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SSD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SSD/ADM1/geoBoundaries-SSD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "STP",
+      "name": "Sao Tome and Principe",
+      "release": "gbOpen",
+      "boundary_id": "STP-ADM1-19237168",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/STP.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/STP/ADM1/geoBoundaries-STP-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SUR",
+      "name": "Suriname",
+      "release": "gbOpen",
+      "boundary_id": "SUR-ADM1-93550828",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SUR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SUR/ADM1/geoBoundaries-SUR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SVK",
+      "name": "Slovakia",
+      "release": "gbOpen",
+      "boundary_id": "SVK-ADM1-25762395",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SVK.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SVK/ADM1/geoBoundaries-SVK-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SVN",
+      "name": "Slovenia",
+      "release": "gbOpen",
+      "boundary_id": "SVN-ADM1-3739544",
+      "year": "2021",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "file": "ADM1/SVN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SVN/ADM1/geoBoundaries-SVN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "release": "gbOpen",
+      "boundary_id": "SWE-ADM1-68755315",
+      "year": "2009",
+      "license": "Creative Commons Attribution 3.0 License",
+      "file": "ADM1/SWE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SWE/ADM1/geoBoundaries-SWE-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SWZ",
+      "name": "Eswatini",
+      "release": "gbOpen",
+      "boundary_id": "SWZ-ADM1-75366066",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/SWZ.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SWZ/ADM1/geoBoundaries-SWZ-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SXM",
+      "name": "Sint Maarten (Dutch part)",
+      "release": "gbHumanitarian",
+      "boundary_id": "SXM-ADM1-10331850",
+      "year": "2018",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SXM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SYC",
+      "name": "Seychelles",
+      "release": "gbOpen",
+      "boundary_id": "SYC-ADM1-4304713",
+      "year": "2018",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "file": "ADM1/SYC.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SYC/ADM1/geoBoundaries-SYC-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "SYR",
+      "name": "Syrian Arab Republic",
+      "release": "gbOpen",
+      "boundary_id": "SYR-ADM1-8384693",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/SYR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SYR/ADM1/geoBoundaries-SYR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TCA",
+      "name": "Turks and Caicos Islands",
+      "release": "gbHumanitarian",
+      "boundary_id": "TCA-ADM1-49179447",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/TCA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/TCA/ADM1/geoBoundaries-TCA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TCD",
+      "name": "Chad",
+      "release": "gbOpen",
+      "boundary_id": "TCD-ADM1-23847190",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TCD.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TCD/ADM1/geoBoundaries-TCD-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TGO",
+      "name": "Togo",
+      "release": "gbOpen",
+      "boundary_id": "TGO-ADM1-44829518",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TGO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TGO/ADM1/geoBoundaries-TGO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "release": "gbOpen",
+      "boundary_id": "THA-ADM1-36821470",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/THA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/THA/ADM1/geoBoundaries-THA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TJK",
+      "name": "Tajikistan",
+      "release": "gbOpen",
+      "boundary_id": "TJK-ADM1-86453995",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TJK.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TJK/ADM1/geoBoundaries-TJK-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TKM",
+      "name": "Turkmenistan",
+      "release": "gbOpen",
+      "boundary_id": "TKM-ADM1-27578892",
+      "year": "2007",
+      "license": "Public Domain",
+      "file": "ADM1/TKM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TKM/ADM1/geoBoundaries-TKM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TLS",
+      "name": "Timor-Leste",
+      "release": "gbOpen",
+      "boundary_id": "TLS-ADM1-58719522",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TLS.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TLS/ADM1/geoBoundaries-TLS-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TON",
+      "name": "Tonga",
+      "release": "gbOpen",
+      "boundary_id": "TON-ADM1-12702645",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TON.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TON/ADM1/geoBoundaries-TON-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TTO",
+      "name": "Trinidad and Tobago",
+      "release": "gbOpen",
+      "boundary_id": "TTO-ADM1-22272344",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TTO.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TTO/ADM1/geoBoundaries-TTO-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "release": "gbOpen",
+      "boundary_id": "TUN-ADM1-13205935",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TUN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUN/ADM1/geoBoundaries-TUN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TUR",
+      "name": "Turkey",
+      "release": "gbOpen",
+      "boundary_id": "TUR-ADM1-25984515",
+      "year": "2021",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/TUR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUR/ADM1/geoBoundaries-TUR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TUV",
+      "name": "Tuvalu",
+      "release": "gbOpen",
+      "boundary_id": "TUV-ADM1-17741764",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TUV.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUV/ADM1/geoBoundaries-TUV-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TWN",
+      "name": "Taiwan",
+      "release": "gbOpen",
+      "boundary_id": "TWN-ADM1-90331920",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TWN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TWN/ADM1/geoBoundaries-TWN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "TZA",
+      "name": "United Republic of Tanzania",
+      "release": "gbOpen",
+      "boundary_id": "TZA-ADM1-36957248",
+      "year": "2015",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/TZA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TZA/ADM1/geoBoundaries-TZA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "release": "gbOpen",
+      "boundary_id": "UGA-ADM1-17295835",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/UGA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UGA/ADM1/geoBoundaries-UGA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "release": "gbOpen",
+      "boundary_id": "UKR-ADM1-14850775",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/UKR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "URY",
+      "name": "Uruguay",
+      "release": "gbOpen",
+      "boundary_id": "URY-ADM1-27058087",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/URY.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/URY/ADM1/geoBoundaries-URY-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "USA",
+      "name": "United States of America",
+      "release": "gbOpen",
+      "boundary_id": "USA-ADM1-66186276",
+      "year": "2018",
+      "license": "Public Domain",
+      "file": "ADM1/USA.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/USA/ADM1/geoBoundaries-USA-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "UZB",
+      "name": "Uzbekistan",
+      "release": "gbOpen",
+      "boundary_id": "UZB-ADM1-4885205",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/UZB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UZB/ADM1/geoBoundaries-UZB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VCT",
+      "name": "Saint Vincent and the Grenadines",
+      "release": "gbOpen",
+      "boundary_id": "VCT-ADM1-94954027",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/VCT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VCT/ADM1/geoBoundaries-VCT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VEN",
+      "name": "Venezuela (Bolivarian Republic of)",
+      "release": "gbOpen",
+      "boundary_id": "VEN-ADM1-42786344",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/VEN.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VEN/ADM1/geoBoundaries-VEN-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VGB",
+      "name": "British Virgin Islands",
+      "release": "gbHumanitarian",
+      "boundary_id": "VGB-ADM1-34233081",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/VGB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/VGB/ADM1/geoBoundaries-VGB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VIR",
+      "name": "United States Virgin Islands",
+      "release": "gbHumanitarian",
+      "boundary_id": "VIR-ADM1-41625752",
+      "year": "2017",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/VIR.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/VIR/ADM1/geoBoundaries-VIR-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VNM",
+      "name": "Viet Nam",
+      "release": "gbOpen",
+      "boundary_id": "VNM-ADM1-63759600",
+      "year": "2008",
+      "license": "Public Domain",
+      "file": "ADM1/VNM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VNM/ADM1/geoBoundaries-VNM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "VUT",
+      "name": "Vanuatu",
+      "release": "gbOpen",
+      "boundary_id": "VUT-ADM1-32282491",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/VUT.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VUT/ADM1/geoBoundaries-VUT-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "WSM",
+      "name": "Samoa",
+      "release": "gbOpen",
+      "boundary_id": "WSM-ADM1-40696546",
+      "year": "2018",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "file": "ADM1/WSM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/WSM/ADM1/geoBoundaries-WSM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "XKX",
+      "name": "Kosovo",
+      "release": "gbOpen",
+      "boundary_id": "XKX-ADM1-2360587",
+      "year": "2021",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "file": "ADM1/XKX.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/XKX/ADM1/geoBoundaries-XKX-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "YEM",
+      "name": "Yemen",
+      "release": "gbOpen",
+      "boundary_id": "YEM-ADM1-18629408",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "file": "ADM1/YEM.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/YEM/ADM1/geoBoundaries-YEM-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "release": "gbOpen",
+      "boundary_id": "ZAF-ADM1-76434192",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/ZAF.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ZAF/ADM1/geoBoundaries-ZAF-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ZMB",
+      "name": "Zambia",
+      "release": "gbOpen",
+      "boundary_id": "ZMB-ADM1-6923714",
+      "year": "2020",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "file": "ADM1/ZMB.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ZMB/ADM1/geoBoundaries-ZMB-ADM1_simplified.geojson"
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "release": "gbOpen",
+      "boundary_id": "ZWE-ADM1-88200057",
+      "year": "2020",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "file": "ADM1/ZWE.geojson",
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ZWE/ADM1/geoBoundaries-ZWE-ADM1_simplified.geojson"
+    }
+  ]
+}

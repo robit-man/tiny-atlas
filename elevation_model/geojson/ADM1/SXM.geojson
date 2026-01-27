@@ -1,0 +1,857 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Low Lands",
+        "shapeISO": "",
+        "shapeID": "10331850B36644248429759",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.113274471,
+              18.053459652
+            ],
+            [
+              -63.134858053,
+              18.054192549
+            ],
+            [
+              -63.138811213000011,
+              18.052967853
+            ],
+            [
+              -63.135069257,
+              18.049627255
+            ],
+            [
+              -63.12670071,
+              18.046426066
+            ],
+            [
+              -63.124284246,
+              18.040510929
+            ],
+            [
+              -63.12058243300001,
+              18.039775695
+            ],
+            [
+              -63.113349465,
+              18.046017584
+            ],
+            [
+              -63.113274471,
+              18.053459652
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Simpson Bay",
+        "shapeISO": "",
+        "shapeID": "10331850B50934498578989",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.12058243300001,
+              18.039775695
+            ],
+            [
+              -63.120701518,
+              18.036479466
+            ],
+            [
+              -63.11653664100001,
+              18.036487716
+            ],
+            [
+              -63.115621704,
+              18.032867417
+            ],
+            [
+              -63.11435291,
+              18.038498619
+            ],
+            [
+              -63.106248436,
+              18.0403496
+            ],
+            [
+              -63.09824693,
+              18.038495703
+            ],
+            [
+              -63.09576177000001,
+              18.03538909
+            ],
+            [
+              -63.094276987,
+              18.03599562
+            ],
+            [
+              -63.095565923,
+              18.034470991
+            ],
+            [
+              -63.093875163,
+              18.034220797
+            ],
+            [
+              -63.093028685,
+              18.032066832
+            ],
+            [
+              -63.088955077,
+              18.03234063
+            ],
+            [
+              -63.086289054,
+              18.029849835
+            ],
+            [
+              -63.083806848,
+              18.029662533
+            ],
+            [
+              -63.08514957,
+              18.036244559
+            ],
+            [
+              -63.088074924,
+              18.039177128
+            ],
+            [
+              -63.089568869,
+              18.038380848
+            ],
+            [
+              -63.08828797200001,
+              18.046568515
+            ],
+            [
+              -63.097653566,
+              18.046352784
+            ],
+            [
+              -63.113274471,
+              18.053459652
+            ],
+            [
+              -63.113349465,
+              18.046017584
+            ],
+            [
+              -63.12058243300001,
+              18.039775695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Cole Bay",
+        "shapeISO": "",
+        "shapeID": "10331850B48823058606717",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.093028685,
+              18.032066832
+            ],
+            [
+              -63.096960091,
+              18.030000632
+            ],
+            [
+              -63.096008004,
+              18.028829901
+            ],
+            [
+              -63.097085656,
+              18.028017576
+            ],
+            [
+              -63.09318732900001,
+              18.026929627
+            ],
+            [
+              -63.091442819,
+              18.022836204
+            ],
+            [
+              -63.08955678,
+              18.024317522
+            ],
+            [
+              -63.082219548,
+              18.024281125
+            ],
+            [
+              -63.079957936,
+              18.022769572
+            ],
+            [
+              -63.079791918,
+              18.018461598
+            ],
+            [
+              -63.075001145,
+              18.021396653
+            ],
+            [
+              -63.07146173000001,
+              18.017264733
+            ],
+            [
+              -63.069386817,
+              18.016780807
+            ],
+            [
+              -63.069965957,
+              18.025800583
+            ],
+            [
+              -63.074471628,
+              18.027820538
+            ],
+            [
+              -63.071436753,
+              18.036773093
+            ],
+            [
+              -63.071455234,
+              18.039773295
+            ],
+            [
+              -63.07407465,
+              18.04336553
+            ],
+            [
+              -63.074999338,
+              18.051821426
+            ],
+            [
+              -63.077785381,
+              18.049725814
+            ],
+            [
+              -63.08828797200001,
+              18.046568515
+            ],
+            [
+              -63.089568869,
+              18.038380848
+            ],
+            [
+              -63.088074924,
+              18.039177128
+            ],
+            [
+              -63.08514957,
+              18.036244559
+            ],
+            [
+              -63.083806848,
+              18.029662533
+            ],
+            [
+              -63.086289054,
+              18.029849835
+            ],
+            [
+              -63.088955077,
+              18.03234063
+            ],
+            [
+              -63.093028685,
+              18.032066832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Cul-de-Sac",
+        "shapeISO": "",
+        "shapeID": "10331850B33438254840395",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.071436753,
+              18.036773093
+            ],
+            [
+              -63.064693646,
+              18.03579594
+            ],
+            [
+              -63.05652610300001,
+              18.029930063
+            ],
+            [
+              -63.056775148,
+              18.034869169
+            ],
+            [
+              -63.05717768600001,
+              18.038465154
+            ],
+            [
+              -63.052991909,
+              18.04755277
+            ],
+            [
+              -63.054941012,
+              18.051014692
+            ],
+            [
+              -63.056359433,
+              18.059777261
+            ],
+            [
+              -63.055150939,
+              18.063319755
+            ],
+            [
+              -63.063143397,
+              18.063770604
+            ],
+            [
+              -63.06640883,
+              18.057728165
+            ],
+            [
+              -63.072540962,
+              18.056333347
+            ],
+            [
+              -63.074999338,
+              18.051821426
+            ],
+            [
+              -63.07407465,
+              18.04336553
+            ],
+            [
+              -63.071455234,
+              18.039773295
+            ],
+            [
+              -63.071436753,
+              18.036773093
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Little Bay Area",
+        "shapeISO": "",
+        "shapeID": "10331850B58773230740282",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.069386817,
+              18.016780807
+            ],
+            [
+              -63.066154484,
+              18.019381161
+            ],
+            [
+              -63.062607813,
+              18.019280203
+            ],
+            [
+              -63.060042284,
+              18.017743131
+            ],
+            [
+              -63.05983707,
+              18.013207403
+            ],
+            [
+              -63.058660314,
+              18.016050992
+            ],
+            [
+              -63.059831034,
+              18.020143283
+            ],
+            [
+              -63.056877533,
+              18.024194428
+            ],
+            [
+              -63.056824544,
+              18.024249493
+            ],
+            [
+              -63.055688484,
+              18.02487939
+            ],
+            [
+              -63.05652610300001,
+              18.029930063
+            ],
+            [
+              -63.064693646,
+              18.03579594
+            ],
+            [
+              -63.071436753,
+              18.036773093
+            ],
+            [
+              -63.074471628,
+              18.027820538
+            ],
+            [
+              -63.069965957,
+              18.025800583
+            ],
+            [
+              -63.069386817,
+              18.016780807
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Philipsburg",
+        "shapeISO": "",
+        "shapeID": "10331850B8927069263395",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.05652610300001,
+              18.029930063
+            ],
+            [
+              -63.055688484,
+              18.02487939
+            ],
+            [
+              -63.056824544,
+              18.024249493
+            ],
+            [
+              -63.056877533,
+              18.024194428
+            ],
+            [
+              -63.059831034,
+              18.020143283
+            ],
+            [
+              -63.055779556,
+              18.023968961
+            ],
+            [
+              -63.052517975,
+              18.02440613
+            ],
+            [
+              -63.043089156,
+              18.021293621
+            ],
+            [
+              -63.04480296,
+              18.017063656
+            ],
+            [
+              -63.04322569,
+              18.005294327
+            ],
+            [
+              -63.041924459,
+              18.012512131
+            ],
+            [
+              -63.043353662,
+              18.017567547
+            ],
+            [
+              -63.04082788800001,
+              18.02560778
+            ],
+            [
+              -63.038028708,
+              18.028911089
+            ],
+            [
+              -63.039686103,
+              18.034349055
+            ],
+            [
+              -63.042870289,
+              18.037164508
+            ],
+            [
+              -63.05140985700001,
+              18.037935944
+            ],
+            [
+              -63.056775148,
+              18.034869169
+            ],
+            [
+              -63.05652610300001,
+              18.029930063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Lower Princess Quarter",
+        "shapeISO": "",
+        "shapeID": "10331850B15358362540055",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.056775148,
+              18.034869169
+            ],
+            [
+              -63.05140985700001,
+              18.037935944
+            ],
+            [
+              -63.042870289,
+              18.037164508
+            ],
+            [
+              -63.04207893000001,
+              18.042168581
+            ],
+            [
+              -63.040249666,
+              18.041528441
+            ],
+            [
+              -63.036945718,
+              18.04329852
+            ],
+            [
+              -63.03011169,
+              18.054698443
+            ],
+            [
+              -63.037427136,
+              18.058023792
+            ],
+            [
+              -63.04047415,
+              18.055793884
+            ],
+            [
+              -63.05202142600001,
+              18.063747343
+            ],
+            [
+              -63.055150939,
+              18.063319755
+            ],
+            [
+              -63.056359433,
+              18.059777261
+            ],
+            [
+              -63.054941012,
+              18.051014692
+            ],
+            [
+              -63.052991909,
+              18.04755277
+            ],
+            [
+              -63.05717768600001,
+              18.038465154
+            ],
+            [
+              -63.056775148,
+              18.034869169
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shapeName": "Upper Princess Quarter",
+        "shapeISO": "",
+        "shapeID": "10331850B22425594672568",
+        "shapeGroup": "SXM",
+        "shapeType": "ADM1",
+        "country_iso3": "SXM",
+        "country_name": "Sint Maarten (Dutch part)",
+        "adm_level": "ADM1",
+        "geoboundaries_release": "gbHumanitarian",
+        "boundary_id": "SXM-ADM1-10331850",
+        "boundary_year": "2018",
+        "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+        "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.04322569,
+              18.005294327
+            ],
+            [
+              -63.039770983000011,
+              18.005808586
+            ],
+            [
+              -63.036528321,
+              18.00993399
+            ],
+            [
+              -63.036677519,
+              18.012260749
+            ],
+            [
+              -63.032547082,
+              18.012701777
+            ],
+            [
+              -63.029227565,
+              18.018471479
+            ],
+            [
+              -63.025482756,
+              18.019609957
+            ],
+            [
+              -63.02837529,
+              18.023241548
+            ],
+            [
+              -63.02030674400001,
+              18.030916851
+            ],
+            [
+              -63.023091373,
+              18.031976837
+            ],
+            [
+              -63.023582272,
+              18.035590741
+            ],
+            [
+              -63.02108837,
+              18.040027194
+            ],
+            [
+              -63.018146292,
+              18.041060958
+            ],
+            [
+              -63.01572409,
+              18.045595559
+            ],
+            [
+              -63.01710472,
+              18.050222433
+            ],
+            [
+              -63.012414688,
+              18.055058253
+            ],
+            [
+              -63.014626357,
+              18.055184176
+            ],
+            [
+              -63.01568699100001,
+              18.056858112
+            ],
+            [
+              -63.01947946,
+              18.056196101
+            ],
+            [
+              -63.023511932,
+              18.057393187
+            ],
+            [
+              -63.02680255,
+              18.054888039
+            ],
+            [
+              -63.03011169,
+              18.054698443
+            ],
+            [
+              -63.036945718,
+              18.04329852
+            ],
+            [
+              -63.040249666,
+              18.041528441
+            ],
+            [
+              -63.04207893000001,
+              18.042168581
+            ],
+            [
+              -63.042870289,
+              18.037164508
+            ],
+            [
+              -63.039686103,
+              18.034349055
+            ],
+            [
+              -63.038028708,
+              18.028911089
+            ],
+            [
+              -63.04082788800001,
+              18.02560778
+            ],
+            [
+              -63.043353662,
+              18.017567547
+            ],
+            [
+              -63.041924459,
+              18.012512131
+            ],
+            [
+              -63.04322569,
+              18.005294327
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "geoboundaries": {
+    "country_iso3": "SXM",
+    "country_name": "Sint Maarten (Dutch part)",
+    "adm_level": "ADM1",
+    "geoboundaries_release": "gbHumanitarian",
+    "boundary_id": "SXM-ADM1-10331850",
+    "boundary_year": "2018",
+    "boundary_license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "source_geojson_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbHumanitarian/SXM/ADM1/geoBoundaries-SXM-ADM1_simplified.geojson"
+  }
+}
