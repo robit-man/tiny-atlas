@@ -300,6 +300,31 @@ def list_logs() -> List[str]:
     return files
 
 
+def _detect_cuda_devices() -> List[str]:
+    if os.environ.get("CUDA_VISIBLE_DEVICES"):
+        return []
+    # Prefer nvidia-smi to avoid importing torch in the UI process
+    try:
+        out = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=index,name", "--format=csv,noheader"],
+            text=True,
+        )
+        lines = [l.strip() for l in out.splitlines() if l.strip()]
+        a100 = []
+        for line in lines:
+            parts = [p.strip() for p in line.split(",", 1)]
+            if len(parts) != 2:
+                continue
+            idx, name = parts
+            if "A100" in name.upper():
+                a100.append(idx)
+        if a100:
+            return a100
+    except Exception:
+        pass
+    return []
+
+
 def tail_lines(path: str, max_lines: int = 2000) -> List[str]:
     try:
         with open(path, "r", encoding="utf-8", errors="ignore") as f:
@@ -530,6 +555,13 @@ def main() -> None:
 
     ensure_venv(args.venv)
     state = load_state()
+    if not state.get("cuda_visible_devices"):
+        auto = _detect_cuda_devices()
+        if auto:
+            state["cuda_visible_devices"] = ",".join(auto)
+            if not state.get("nproc"):
+                state["nproc"] = len(auto)
+            save_state(state)
     curses.wrapper(main_curses, state)
 
 
