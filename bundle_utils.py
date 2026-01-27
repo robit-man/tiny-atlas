@@ -136,6 +136,58 @@ def dequantize_mean_int16(q: np.ndarray, scale_m: float) -> np.ndarray:
     q = q.astype(np.float32, copy=False)
     return q * float(scale_m)
 
+def decode_patch(sess, z: np.ndarray) -> np.ndarray:
+    """
+    Run decoder ONNX session on latent vectors.
+    Returns [ps, ps] float32 (normalized).
+    """
+    inp_name = sess.get_inputs()[0].name
+    out = sess.run(None, {inp_name: z.astype(np.float32, copy=False)})[0]
+    out = np.asarray(out)
+    if out.ndim == 4:
+        return out[0, 0]
+    if out.ndim == 3:
+        return out[0]
+    return out
+
+
+# -------------------------
+# Terrarium helpers (for infer_bundle_latlon)
+# -------------------------
+
+def latlon_to_tile_xy(lat_deg: float, lon_deg: float, z: int) -> Tuple[int, int]:
+    lat_rad = math.radians(max(min(lat_deg, 85.05112878), -85.05112878))
+    n = 2 ** z
+    xtile = int((lon_deg + 180.0) / 360.0 * n)
+    ytile = int((1.0 - math.asinh(math.tan(lat_rad)) / math.pi) / 2.0 * n)
+    xtile = max(0, min(n - 1, xtile))
+    ytile = max(0, min(n - 1, ytile))
+    return xtile, ytile
+
+
+def latlon_to_pixel(lat_deg: float, lon_deg: float, z: int, tile_size: int = 256) -> Tuple[float, float]:
+    """
+    Global pixel coordinate in the zoom plane (not local-to-tile).
+    """
+    lat_rad = math.radians(max(min(lat_deg, 85.05112878), -85.05112878))
+    n = 2 ** z
+    x = (lon_deg + 180.0) / 360.0 * n * tile_size
+    y = (1.0 - math.asinh(math.tan(lat_rad)) / math.pi) / 2.0 * n * tile_size
+    return x, y
+
+
+def terr_bilinear_sample(tile: np.ndarray, fx: float, fy: float) -> float:
+    H, W = tile.shape
+    fx = max(0.0, min(W - 1.001, fx))
+    fy = max(0.0, min(H - 1.001, fy))
+    x0 = int(math.floor(fx)); y0 = int(math.floor(fy))
+    x1 = min(W - 1, x0 + 1); y1 = min(H - 1, y0 + 1)
+    dx = fx - x0; dy = fy - y0
+    v00 = tile[y0, x0]; v10 = tile[y0, x1]
+    v01 = tile[y1, x0]; v11 = tile[y1, x1]
+    v0 = v00 * (1 - dx) + v10 * dx
+    v1 = v01 * (1 - dx) + v11 * dx
+    return float(v0 * (1 - dy) + v1 * dy)
 
 # -------------------------
 # Bundle readers

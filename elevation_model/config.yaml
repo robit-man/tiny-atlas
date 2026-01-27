@@ -1,0 +1,45 @@
+seed: 1337
+
+data:
+  max_tiles: 0
+  shuffle_tiles: true
+  cache_tiles: 8
+  samples_per_tile: 1024
+  tile_weight_cos_lat: true
+
+train:
+  epochs: 5
+  steps_per_epoch: 0
+  global_batch_size: 65536
+  lr: 1.0e-3
+  weight_decay: 1.0e-6
+  grad_clip_norm: 1.0
+  amp: true
+  loss: huber
+  huber_beta: 1.0
+
+  num_workers: 8
+  prefetch_factor: 2
+  persistent_workers: true
+  log_every_steps: 50
+
+eval:
+  enabled: true
+  every_steps: 0
+  num_points_step: 0
+  num_points_epoch: 8192
+
+model:
+  input_in_degrees: true
+  num_frequencies: 10
+  include_input: true
+  hidden_dim: 256
+  num_layers: 6
+  activation: gelu
+  dropout: 0.0
+  output_scale_m: 1.0
+
+run:
+  out_dir: elevation_model/runs
+  ckpt_dir: elevation_model/checkpoints
+  best_name: best_latlon.pt
