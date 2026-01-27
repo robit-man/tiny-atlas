@@ -92,6 +92,14 @@ torchrun --standalone --nproc_per_node=8 elevation_model/train_moe_ddp.py \
   --tiles-root "$TILES_ROOT"
 ```
 
+### Train (A100×3, 80GB tuned config)
+```bash
+export TILES_ROOT=/path/to/tiles
+torchrun --standalone --nproc_per_node=3 elevation_model/train_moe_ddp.py \
+  --config elevation_model/config_moe_a100.yaml \
+  --tiles-root "$TILES_ROOT"
+```
+
 Outputs:
 - `elevation_model/runs_moe/<run_id>/metrics.jsonl`
 - `elevation_model/checkpoints_moe/best_moe.pt`

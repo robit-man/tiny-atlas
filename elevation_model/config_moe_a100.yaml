@@ -1,0 +1,70 @@
+seed: 1337
+
+data:
+  geojson_root: elevation_model/geojson
+  regions_index: elevation_model/regions_index.json
+  elev_scale_m: 2000.0
+
+  max_tiles: 0
+  shuffle_tiles: true
+  cache_tiles: 16
+  samples_per_tile: 4096
+  tile_weight_cos_lat: true
+  bin_deg: 2.0
+
+train:
+  global_batch_size: 131072
+  lr: 1.0e-3
+  weight_decay: 1.0e-6
+  grad_clip_norm: 1.0
+  amp: true
+  loss: huber
+  huber_beta: 1.0
+
+  num_workers: 16
+  prefetch_factor: 4
+  persistent_workers: true
+  log_every_steps: 50
+  steps_per_epoch: 2000
+
+  stages:
+    - name: base
+      epochs: 4
+      train_levels: ["base"]
+    - name: adm0
+      epochs: 3
+      train_levels: ["adm0"]
+    - name: adm1
+      epochs: 3
+      train_levels: ["adm1"]
+    - name: adm2
+      epochs: 3
+      train_levels: ["adm2"]
+    - name: adm3
+      epochs: 4
+      train_levels: ["adm3"]
+
+eval:
+  enabled: true
+  every_steps: 0
+  num_points_step: 0
+  num_points_epoch: 16384
+
+model:
+  input_in_degrees: true
+  num_frequencies: 14
+  include_input: true
+  base_hidden: 768
+  base_layers: 8
+  level_hidden: 192
+  level_layers: 4
+  embed_dim: 24
+  activation: gelu
+  dropout: 0.0
+  levels: [0, 1, 2, 3]
+  output_scale_m: 1.0
+
+run:
+  out_dir: elevation_model/runs_moe_a100
+  ckpt_dir: elevation_model/checkpoints_moe_a100
+  best_name: best_moe.pt
